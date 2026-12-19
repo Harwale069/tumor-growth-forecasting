@@ -12,6 +12,7 @@ This repository contains the training/preprocessing programs and documentation o
 - `src/combine.py` — combines prepared source datasets where the user has the necessary source files.
 - `src/overnight2.py` — adaptive hyperparameter and ensemble search; this public copy removes machine-specific paths and service-management side effects.
 - `src/import_to_mlflow.py` — imports historical result JSONs into MLflow and logs the JSON files as artifacts.
+- `breast_long.csv` — generated breast-only training table (2,185 measurements, 221 mouse series, 8 experiment groups).
 - `results/BASELINE_RESULTS.md` — previously recorded aggregate comparison.
 - `data/PROVENANCE.md` — dataset sources, attribution, and redistribution limits.
 
@@ -19,17 +20,18 @@ This repository contains the training/preprocessing programs and documentation o
 
 The breast xenograft workbook `data/ebos_data_breast.xlsx` is included. It comes from Zenodo record [10.5281/zenodo.10607753](https://doi.org/10.5281/zenodo.10607753), which lists **CC BY 4.0**. The published file checksum was verified against the source record. Cite the dataset authors, link to the licence, and indicate changes.
 
-The Xeva/PDXE data source is [Zenodo record 10.5281/zenodo.19354439](https://doi.org/10.5281/zenodo.19354439). Its record description contains a data-use policy and citation instructions but does not show a clear reuse licence in its current metadata. It is therefore not included; obtain it from the source and clarify reuse terms before redistributing or publishing derived files.
+The included `breast_long.csv` is a derived table from the CC BY 4.0 workbook; it contains only breast xenograft rows. The Xeva/PDXE data source is [Zenodo record 10.5281/zenodo.19354439](https://doi.org/10.5281/zenodo.19354439). Its record description contains a data-use policy and citation instructions but does not show a clear reuse licence in its current metadata. It is therefore not included; obtain it from the source and clarify reuse terms before redistributing or publishing derived files.
 
 **No raw PDXE or row-level combined dataset is published here.** The local aggregate sizes and result metrics below are documentation only.
 
 ## Quick start
 
-Install dependencies from `requirements.txt`, then run from the repository root:
+Install dependencies from `requirements.txt`, then run from the repository root. The prepared breast-only CSV is included; rerun the preprocessing script to regenerate it:
 
 ```bash
-python src/prep_data.py
 python src/train2.py --csv breast_long.csv --mode exp --base 1
+# Optional: regenerate breast_long.csv from the included workbook
+python src/prep_data.py
 ```
 
 For the historical combined-data experiment, obtain the required PDXE data under its applicable terms, prepare the files expected by `src/pdxe_prep.py`, and follow the source provenance instructions. That combined dataset is deliberately not bundled.
