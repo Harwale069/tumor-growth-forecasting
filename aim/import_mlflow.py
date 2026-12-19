@@ -12,6 +12,7 @@ import sys
 from typing import Any
 
 from aim import Repo, Run
+from aim.sdk.types import QueryReportMode
 from mlflow.entities import ViewType
 from mlflow.tracking import MlflowClient
 
@@ -21,7 +22,7 @@ AIM_REPO_PATH = os.environ.get("AIM_REPO_PATH", "/aimdata")
 
 def existing_mlflow_ids(repo: Repo) -> set[str]:
     imported: set[str] = set()
-    for aim_run in repo.iter_runs():
+    for aim_run in repo.query_runs(report_mode=QueryReportMode.DISABLED):
         try:
             value = aim_run["mlflow_run_id"]
         except (KeyError, TypeError, AttributeError):
@@ -127,7 +128,7 @@ def main() -> int:
             flush=True,
         )
 
-    final_count = sum(1 for _ in repo.iter_runs())
+    final_count = sum(1 for _ in repo.query_runs(report_mode=QueryReportMode.DISABLED))
     print(
         f"imported_this_pass={imported} skipped_existing={skipped} "
         f"aim_total_runs={final_count}",
