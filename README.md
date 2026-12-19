@@ -47,3 +47,19 @@ These results are exploratory and based on preclinical xenograft data. They do n
 ## Code licensing
 
 The repository is public, but **no software licence has been selected for the project source code**. Public visibility is not a grant of reuse rights. The breast dataset remains under its separate CC BY 4.0 licence; see [data/PROVENANCE.md](data/PROVENANCE.md).
+
+
+## Research dashboard
+
+A Streamlit research dashboard is included under dashboard/. It reads runs from an MLflow tracking server and provides an experiment explorer, run-level metric inspection, prediction-artifact plots when available, and interactive observed tumor-growth plots from breast_long.csv.
+
+Run locally from the repository root:
+
+```bash
+pip install -r dashboard/requirements.txt
+MLFLOW_TRACKING_URI=http://127.0.0.1:5000 streamlit run dashboard/app.py
+```
+
+The dashboard intentionally separates the GRU neural sequence model from the Gompertz, persistence, and exponential classical reference baselines. The current project has only one deep recurrent architecture, so the baseline comparison is not evidence that GRU is the best neural architecture. See [docs/MODEL_COMPARISON.md](docs/MODEL_COMPARISON.md) for the proposed controlled GRU/LSTM/vanilla-RNN benchmark.
+
+The dashboard's archived score chart is explicitly labelled as historical combined-data evidence. The underlying historical runs included PDXE observations that are not included in the public breast-only data release. The dashboard does not relabel those numbers as fresh breast-only results.
