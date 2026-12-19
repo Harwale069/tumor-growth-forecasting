@@ -16,4 +16,6 @@ The record asks users to cite Gao et al. (2015), *Nature Medicine*, DOI 10.1038/
 
 ## Derived datasets
 
-The following row-level files are not distributed in this repository: `breast_long.csv`, `pdxe_long.csv`, `combined_long.csv`, and `combined2_long.csv`. Recreate them from source datasets after checking the applicable terms.
+`breast_long.csv` is included. It contains 2,185 processed measurements from 221 mouse series across 8 experiment groups, derived from the included CC BY 4.0 breast workbook using `src/prep_data.py`.
+
+The PDXE-only and combined row-level files `pdxe_long.csv`, `combined_long.csv`, and `combined2_long.csv` are not included because the latter historically incorporate the PDXE component. Recreate them only after obtaining the relevant source files and clarifying their terms.
