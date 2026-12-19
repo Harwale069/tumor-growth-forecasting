@@ -17,7 +17,7 @@ This repository contains the training/preprocessing programs and documentation o
 
 ## Dataset access and terms
 
-The breast xenograft source workbook is available from Zenodo record [10.5281/zenodo.10607753](https://doi.org/10.5281/zenodo.10607753), under **CC BY 4.0**. Download the workbook from that record and place it at `data/ebos_data_breast.xlsx`. Cite the dataset authors and follow the licence terms.
+The breast xenograft workbook `data/ebos_data_breast.xlsx` is included. It comes from Zenodo record [10.5281/zenodo.10607753](https://doi.org/10.5281/zenodo.10607753), which lists **CC BY 4.0**. The published file checksum was verified against the source record. Cite the dataset authors, link to the licence, and indicate changes.
 
 The Xeva/PDXE data source is [Zenodo record 10.5281/zenodo.19354439](https://doi.org/10.5281/zenodo.19354439). Its record description contains a data-use policy and citation instructions but does not show a clear reuse licence in its current metadata. It is therefore not included; obtain it from the source and clarify reuse terms before redistributing or publishing derived files.
 
@@ -25,7 +25,7 @@ The Xeva/PDXE data source is [Zenodo record 10.5281/zenodo.19354439](https://doi
 
 ## Quick start
 
-Install dependencies from `requirements.txt`, download the breast workbook as described above, then run from the repository root:
+Install dependencies from `requirements.txt`, then run from the repository root:
 
 ```bash
 python src/prep_data.py
