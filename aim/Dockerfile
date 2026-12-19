@@ -1,0 +1,8 @@
+FROM python:3.12-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 HOME=/tmp
+RUN pip install --no-cache-dir "aim==3.29.1" "mlflow==3.18.2"
+WORKDIR /aimdata
+EXPOSE 43800
+USER 1000:1000
+ENTRYPOINT ["aim"]
+CMD ["up", "--host", "0.0.0.0", "--port", "43800", "--repo", "/aimdata"]
