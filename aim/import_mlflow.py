@@ -27,8 +27,8 @@ def existing_mlflow_ids(repo: Repo) -> set[str]:
             value = aim_run["mlflow_run_id"]
         except (KeyError, TypeError, AttributeError):
             continue
-        finally:
-            aim_run.close()
+        # Read-only Aim Run handles do not own a writable RunTracker and must
+        # not be closed through the writer cleanup path.
         if isinstance(value, str) and value:
             imported.add(value)
     return imported
