@@ -7,3 +7,4 @@ EXPOSE 43800
 USER 1000:1000
 ENTRYPOINT ["aim"]
 CMD ["up", "--host", "0.0.0.0", "--port", "43800", "--repo", "/aimdata"]
+COPY aim/import_mlflow.py /app/aim/import_mlflow.py
