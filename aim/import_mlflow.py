@@ -60,7 +60,7 @@ def copy_run(client: MlflowClient, repo: Repo, experiment: Any, source_run: Any)
         system_tracking_interval=None,
         log_system_params=False,
         capture_terminal_logs=False,
-        experiment=str(experiment.experiment_id),
+        experiment=str(experiment.name),
     )
     try:
         aim_run.name = str(run_name)
