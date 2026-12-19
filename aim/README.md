@@ -30,7 +30,7 @@ docker run -d --name tumor-growth-aim --network host \
   tumor-growth-aim up --host 192.168.1.26 --port 43800 --repo /aimdata
 ```
 
-The MLflow conversion copies metrics, tags, parameters, run notes, and supported artifacts into Aim's own repository. It does not delete or rewrite the MLflow source. Current Aim documentation describes conversion support for image, text, and audio artifact extensions; unsupported artifact types stay in MLflow.
+The deployment's incremental importer copies MLflow run names, experiment metadata, parameters, tags, status, and full metric histories into Aim's own repository. It explicitly finalizes each Aim run and skips MLflow run IDs that are already present. Artifacts remain in MLflow and are not duplicated by this metadata/metric import. This keeps the import bounded and preserves MLflow as the artifact source of truth.
 
 ## Research reporting rules
 
