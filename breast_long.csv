@@ -1,0 +1,2186 @@
+id,t,v,chemo,rad,group
+Breast Model (LUC26A)|1A-1,22.0,621.29,0,0,Vehicle
+Breast Model (LUC26A)|1A-1,24.0,768.35,0,0,Vehicle
+Breast Model (LUC26A)|1A-1,27.0,1132.3,0,0,Vehicle
+Breast Model (LUC26A)|1A-1,28.0,1239.755,0,0,Vehicle
+Breast Model (LUC26A)|1A-1,32.0,1387.2,0,0,Vehicle
+Breast Model (LUC26A)|1A-2,22.0,608.46,0,0,Vehicle
+Breast Model (LUC26A)|1A-2,24.0,650.475,0,0,Vehicle
+Breast Model (LUC26A)|1A-2,27.0,844.74,0,0,Vehicle
+Breast Model (LUC26A)|1A-2,28.0,964.8,0,0,Vehicle
+Breast Model (LUC26A)|1A-2,32.0,1107.072,0,0,Vehicle
+Breast Model (LUC26A)|1A-3,22.0,536.14,0,0,Vehicle
+Breast Model (LUC26A)|1A-3,24.0,1008.0,0,0,Vehicle
+Breast Model (LUC26A)|1A-3,27.0,1391.59,0,0,Vehicle
+Breast Model (LUC26A)|1A-3,28.0,1743.75,0,0,Vehicle
+Breast Model (LUC26A)|1A-3,32.0,1802.493,0,0,Vehicle
+Breast Model (LUC26A)|1A-4,22.0,525.73,0,0,Vehicle
+Breast Model (LUC26A)|1A-4,24.0,662.7,0,0,Vehicle
+Breast Model (LUC26A)|1A-4,27.0,1193.242,0,0,Vehicle
+Breast Model (LUC26A)|1A-4,28.0,1015.136,0,0,Vehicle
+Breast Model (LUC26A)|1A-4,32.0,1096.664,0,0,Vehicle
+Breast Model (LUC26A)|1A-5,22.0,492.63,0,0,Vehicle
+Breast Model (LUC26A)|1A-5,24.0,665.0,0,0,Vehicle
+Breast Model (LUC26A)|1A-5,27.0,865.15,0,0,Vehicle
+Breast Model (LUC26A)|1A-5,28.0,1080.0,0,0,Vehicle
+Breast Model (LUC26A)|1A-5,32.0,1134.678,0,0,Vehicle
+Breast Model (LUC26A)|1A-6,22.0,489.28,0,0,Vehicle
+Breast Model (LUC26A)|1A-6,24.0,597.861,0,0,Vehicle
+Breast Model (LUC26A)|1A-6,27.0,761.3585,0,0,Vehicle
+Breast Model (LUC26A)|1A-6,28.0,816.75,0,0,Vehicle
+Breast Model (LUC26A)|1A-6,32.0,847.0,0,0,Vehicle
+Breast Model (LUC26A)|1A-7,22.0,468.29,0,0,Vehicle
+Breast Model (LUC26A)|1A-7,24.0,597.861,0,0,Vehicle
+Breast Model (LUC26A)|1A-7,27.0,733.1625,0,0,Vehicle
+Breast Model (LUC26A)|1A-7,28.0,928.464,0,0,Vehicle
+Breast Model (LUC26A)|1A-7,32.0,1248.075,0,0,Vehicle
+Breast Model (LUC26A)|1A-8,22.0,460.2,0,0,Vehicle
+Breast Model (LUC26A)|1A-8,24.0,671.058,0,0,Vehicle
+Breast Model (LUC26A)|1A-8,27.0,760.725,0,0,Vehicle
+Breast Model (LUC26A)|1A-8,28.0,816.48,0,0,Vehicle
+Breast Model (LUC26A)|1A-8,32.0,989.5975,0,0,Vehicle
+Breast Model (LUC26A)|2A-1,22.0,662.36,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-1,24.0,650.0,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-1,27.0,755.634,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-1,28.0,705.4985,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-1,32.0,663.065,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-2,22.0,589.27,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-2,24.0,641.8445,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-2,27.0,729.0,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-2,28.0,684.2805,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-2,32.0,602.176,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-3,22.0,557.32,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-3,24.0,801.9675,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-3,27.0,784.2565,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-3,28.0,769.824,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-3,32.0,778.2055,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-4,22.0,517.65,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-4,24.0,837.6105,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-4,27.0,958.23,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-4,28.0,935.712,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-4,32.0,808.992,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-5,22.0,504.01,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-5,24.0,675.0,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-5,27.0,665.0,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-5,28.0,685.0,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-5,32.0,563.108,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-6,22.0,481.94,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-6,24.0,672.525,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-6,27.0,715.5625,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-6,28.0,716.625,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-6,32.0,752.328,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-7,22.0,476.05,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-7,24.0,722.1375,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-7,27.0,784.146,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-7,28.0,796.027,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-7,32.0,680.0,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-8,22.0,458.24,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-8,24.0,839.808,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-8,27.0,968.832,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-8,28.0,851.472,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26A)|2A-8,32.0,620.994,1,0,Sunitinib - 120mg/kg
+Breast Model (LUC26B)|1B-1,22.0,429.13,0,0,Vehicle
+Breast Model (LUC26B)|1B-1,24.0,583.176,0,0,Vehicle
+Breast Model (LUC26B)|1B-1,27.0,644.5165,0,0,Vehicle
+Breast Model (LUC26B)|1B-1,28.0,714.07,0,0,Vehicle
+Breast Model (LUC26B)|1B-1,32.0,848.318,0,0,Vehicle
+Breast Model (LUC26B)|1B-1,34.0,1039.68,0,0,Vehicle
+Breast Model (LUC26B)|1B-1,36.0,1288.408,0,0,Vehicle
+Breast Model (LUC26B)|1B-2,22.0,427.88,0,0,Vehicle
+Breast Model (LUC26B)|1B-2,24.0,617.463,0,0,Vehicle
+Breast Model (LUC26B)|1B-2,27.0,588.0625,0,0,Vehicle
+Breast Model (LUC26B)|1B-2,28.0,716.1075,0,0,Vehicle
+Breast Model (LUC26B)|1B-2,32.0,921.984,0,0,Vehicle
+Breast Model (LUC26B)|1B-2,34.0,914.837,0,0,Vehicle
+Breast Model (LUC26B)|1B-2,36.0,1072.17,0,0,Vehicle
+Breast Model (LUC26B)|1B-3,22.0,387.77,0,0,Vehicle
+Breast Model (LUC26B)|1B-3,24.0,631.75,0,0,Vehicle
+Breast Model (LUC26B)|1B-3,27.0,668.039,0,0,Vehicle
+Breast Model (LUC26B)|1B-3,28.0,720.0,0,0,Vehicle
+Breast Model (LUC26B)|1B-3,32.0,1038.163,0,0,Vehicle
+Breast Model (LUC26B)|1B-3,34.0,1137.032,0,0,Vehicle
+Breast Model (LUC26B)|1B-3,36.0,1224.496,0,0,Vehicle
+Breast Model (LUC26B)|1B-4,22.0,380.96,0,0,Vehicle
+Breast Model (LUC26B)|1B-4,24.0,527.589,0,0,Vehicle
+Breast Model (LUC26B)|1B-4,27.0,530.16,0,0,Vehicle
+Breast Model (LUC26B)|1B-4,28.0,655.0,0,0,Vehicle
+Breast Model (LUC26B)|1B-4,32.0,871.2,0,0,Vehicle
+Breast Model (LUC26B)|1B-4,34.0,1007.19,0,0,Vehicle
+Breast Model (LUC26B)|1B-4,36.0,950.48,0,0,Vehicle
+Breast Model (LUC26B)|1B-5,22.0,349.49,0,0,Vehicle
+Breast Model (LUC26B)|1B-5,24.0,641.9655,0,0,Vehicle
+Breast Model (LUC26B)|1B-5,27.0,686.94,0,0,Vehicle
+Breast Model (LUC26B)|1B-5,28.0,715.0,0,0,Vehicle
+Breast Model (LUC26B)|1B-5,32.0,942.5565,0,0,Vehicle
+Breast Model (LUC26B)|1B-5,34.0,1259.126,0,0,Vehicle
+Breast Model (LUC26B)|1B-5,36.0,1314.514,0,0,Vehicle
+Breast Model (LUC26B)|1B-6,22.0,346.46,0,0,Vehicle
+Breast Model (LUC26B)|1B-6,24.0,658.282,0,0,Vehicle
+Breast Model (LUC26B)|1B-6,27.0,639.032,0,0,Vehicle
+Breast Model (LUC26B)|1B-6,28.0,775.0,0,0,Vehicle
+Breast Model (LUC26B)|1B-6,32.0,1143.76,0,0,Vehicle
+Breast Model (LUC26B)|1B-6,34.0,975.7125,0,0,Vehicle
+Breast Model (LUC26B)|1B-6,36.0,1384.212,0,0,Vehicle
+Breast Model (LUC26B)|1B-7,22.0,310.65,0,0,Vehicle
+Breast Model (LUC26B)|1B-7,24.0,664.042,0,0,Vehicle
+Breast Model (LUC26B)|1B-7,27.0,584.016,0,0,Vehicle
+Breast Model (LUC26B)|1B-7,28.0,765.184,0,0,Vehicle
+Breast Model (LUC26B)|1B-7,32.0,1098.5,0,0,Vehicle
+Breast Model (LUC26B)|1B-7,34.0,1212.03,0,0,Vehicle
+Breast Model (LUC26B)|1B-7,36.0,1298.088,0,0,Vehicle
+Breast Model (LUC26B)|1B-8,22.0,309.68,0,0,Vehicle
+Breast Model (LUC26B)|1B-8,24.0,727.0115,0,0,Vehicle
+Breast Model (LUC26B)|1B-8,27.0,671.058,0,0,Vehicle
+Breast Model (LUC26B)|1B-8,28.0,870.732,0,0,Vehicle
+Breast Model (LUC26B)|1B-8,32.0,1111.982,0,0,Vehicle
+Breast Model (LUC26B)|1B-8,34.0,1368.9,0,0,Vehicle
+Breast Model (LUC26B)|1B-8,36.0,1368.9,0,0,Vehicle
+Breast Model (LUC26B)|2B-1,22.0,430.6,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-1,24.0,719.95,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-1,27.0,1139.909,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-1,28.0,941.92,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-1,32.0,705.6,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-1,34.0,684.2805,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-1,36.0,911.754,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-2,22.0,421.79,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-2,24.0,583.358,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-2,27.0,547.832,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-2,28.0,516.304,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-2,32.0,583.1595,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-2,34.0,534.578,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-2,36.0,498.15,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-3,22.0,387.81,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-3,24.0,561.086,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-3,27.0,492.7195,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-3,28.0,647.7635,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-3,32.0,525.8435,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-3,34.0,602.176,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-3,36.0,726.7165,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-4,22.0,378.01,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-4,24.0,617.472,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-4,27.0,631.75,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-4,28.0,680.0,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-4,32.0,695.0,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-4,34.0,579.483,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-4,36.0,700.0,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-5,22.0,350.63,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-5,24.0,658.63,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-5,27.0,588.248,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-5,28.0,592.012,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-5,32.0,538.265,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-5,34.0,579.784,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-5,36.0,600.848,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-6,22.0,345.77,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-6,24.0,575.0,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-6,27.0,600.0,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-6,28.0,758.16,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-6,32.0,557.568,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-6,34.0,685.0,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-6,36.0,681.462,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-7,22.0,313.02,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-7,24.0,599.04,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-7,27.0,524.768,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-7,28.0,573.0875,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-7,32.0,495.616,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-7,34.0,602.176,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-7,36.0,541.696,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-8,22.0,308.17,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-8,24.0,534.1245,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-8,27.0,416.7845,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-8,28.0,584.016,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-8,32.0,583.2,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-8,34.0,596.232,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-8,36.0,621.075,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-9,22.0,404.57,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-9,24.0,438.893,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-9,27.0,524.3535,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-9,28.0,448.592,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-9,32.0,372.0875,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-9,34.0,418.176,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC26B)|2B-9,36.0,525.0,1,0,Sunitinib - 60mg/kg
+Breast Model (LUC15)|1,7.0,96.25,0,0,Vehicle
+Breast Model (LUC15)|1,10.0,184.96,0,0,Vehicle
+Breast Model (LUC15)|1,11.0,181.48,0,0,Vehicle
+Breast Model (LUC15)|1,13.0,338.69,0,0,Vehicle
+Breast Model (LUC15)|1,15.0,372.29,0,0,Vehicle
+Breast Model (LUC15)|1,17.0,578.81,0,0,Vehicle
+Breast Model (LUC15)|1,19.0,767.05,0,0,Vehicle
+Breast Model (LUC15)|1,21.0,740.66,0,0,Vehicle
+Breast Model (LUC15)|1,24.0,838.24,0,0,Vehicle
+Breast Model (LUC15)|1,27.0,1019.83,0,0,Vehicle
+Breast Model (LUC15)|2,7.0,36.0,0,0,Vehicle
+Breast Model (LUC15)|2,10.0,135.0,0,0,Vehicle
+Breast Model (LUC15)|2,11.0,204.77,0,0,Vehicle
+Breast Model (LUC15)|2,13.0,220.5,0,0,Vehicle
+Breast Model (LUC15)|2,15.0,329.6,0,0,Vehicle
+Breast Model (LUC15)|2,17.0,388.08,0,0,Vehicle
+Breast Model (LUC15)|2,19.0,650.0,0,0,Vehicle
+Breast Model (LUC15)|2,21.0,700.09,0,0,Vehicle
+Breast Model (LUC15)|2,24.0,1027.0,0,0,Vehicle
+Breast Model (LUC15)|2,27.0,1468.82,0,0,Vehicle
+Breast Model (LUC15)|3,7.0,120.79,0,0,Vehicle
+Breast Model (LUC15)|3,10.0,184.32,0,0,Vehicle
+Breast Model (LUC15)|3,11.0,213.16,0,0,Vehicle
+Breast Model (LUC15)|3,13.0,480.13,0,0,Vehicle
+Breast Model (LUC15)|3,15.0,522.45,0,0,Vehicle
+Breast Model (LUC15)|3,17.0,716.63,0,0,Vehicle
+Breast Model (LUC15)|3,19.0,1169.62,0,0,Vehicle
+Breast Model (LUC15)|3,21.0,1142.0,0,0,Vehicle
+Breast Model (LUC15)|3,24.0,1335.1,0,0,Vehicle
+Breast Model (LUC15)|3,27.0,1814.76,0,0,Vehicle
+Breast Model (LUC15)|4,7.0,85.0,0,0,Vehicle
+Breast Model (LUC15)|4,10.0,244.69,0,0,Vehicle
+Breast Model (LUC15)|4,11.0,222.16,0,0,Vehicle
+Breast Model (LUC15)|4,13.0,279.3,0,0,Vehicle
+Breast Model (LUC15)|4,15.0,334.04,0,0,Vehicle
+Breast Model (LUC15)|4,17.0,465.49,0,0,Vehicle
+Breast Model (LUC15)|4,19.0,710.0,0,0,Vehicle
+Breast Model (LUC15)|4,21.0,720.0,0,0,Vehicle
+Breast Model (LUC15)|4,24.0,1266.13,0,0,Vehicle
+Breast Model (LUC15)|4,27.0,1526.26,0,0,Vehicle
+Breast Model (LUC15)|5,7.0,67.76,0,0,Vehicle
+Breast Model (LUC15)|5,10.0,144.0,0,0,Vehicle
+Breast Model (LUC15)|5,11.0,248.29,0,0,Vehicle
+Breast Model (LUC15)|5,13.0,336.0,0,0,Vehicle
+Breast Model (LUC15)|5,15.0,441.45,0,0,Vehicle
+Breast Model (LUC15)|5,17.0,533.23,0,0,Vehicle
+Breast Model (LUC15)|5,19.0,948.71,0,0,Vehicle
+Breast Model (LUC15)|5,21.0,826.88,0,0,Vehicle
+Breast Model (LUC15)|5,24.0,898.54,0,0,Vehicle
+Breast Model (LUC15)|5,27.0,1767.87,0,0,Vehicle
+Breast Model (LUC15)|1,29.0,391.07,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,31.0,466.32,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,33.0,578.26,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,35.0,578.26,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,37.0,534.58,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,40.0,689.59,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,42.0,671.06,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,46.0,661.89,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,48.0,749.7,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,50.0,888.88,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,52.0,804.65,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,54.0,740.9,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,58.0,992.48,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|1,60.0,922.72,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,29.0,566.51,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,31.0,831.67,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,33.0,900.21,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,35.0,1062.5,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,37.0,1039.51,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,40.0,1198.64,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,42.0,1278.49,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,46.0,1344.36,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,48.0,1254.03,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,50.0,1322.96,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,52.0,1398.28,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,54.0,1299.4,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,58.0,1364.68,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|2,60.0,1656.83,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,29.0,552.96,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,31.0,788.54,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,33.0,633.59,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,35.0,804.65,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,37.0,763.99,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,40.0,941.92,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,42.0,955.21,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,46.0,978.76,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,48.0,1033.52,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,50.0,1116.0,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,52.0,1246.27,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,54.0,1230.08,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,58.0,1420.07,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|3,60.0,1456.27,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,29.0,678.04,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,31.0,684.45,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,33.0,789.98,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,35.0,847.0,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,37.0,828.14,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,40.0,907.5,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,42.0,919.37,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,46.0,978.65,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,48.0,943.94,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,50.0,1058.22,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,52.0,1250.0,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,54.0,1022.66,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,58.0,1335.3,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|4,60.0,1489.89,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,29.0,364.14,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,31.0,368.08,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,33.0,444.34,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,35.0,542.72,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,37.0,561.09,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,40.0,681.46,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,42.0,740.9,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,46.0,728.28,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,48.0,901.45,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,50.0,1015.93,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,52.0,1072.21,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,54.0,997.25,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,58.0,1103.48,1,0,Sunitinib - 60mg/kg continously
+Breast Model (LUC15)|5,60.0,1231.2,1,0,Sunitinib - 60mg/kg continously
+Human breast model (AB12-07)|1-1,22.0,461.18604350000004,0,0,Vehicle
+Human breast model (AB12-07)|1-1,24.0,513.6024825000001,0,0,Vehicle
+Human breast model (AB12-07)|1-1,26.0,721.8567535,0,0,Vehicle
+Human breast model (AB12-07)|1-1,28.0,754.373304,0,0,Vehicle
+Human breast model (AB12-07)|1-1,30.0,1073.7210995,0,0,Vehicle
+Human breast model (AB12-07)|1-1,32.0,1202.8854294999999,0,0,Vehicle
+Human breast model (AB12-07)|1-1,34.0,1531.019475,0,0,Vehicle
+Human breast model (AB12-07)|1-1,36.0,2352.5791470000004,0,0,Vehicle
+Human breast model (AB12-07)|1-1,38.0,3214.6841999999997,0,0,Vehicle
+Human breast model (AB12-07)|1-2,22.0,444.3599999999999,0,0,Vehicle
+Human breast model (AB12-07)|1-2,24.0,569.6163194999999,0,0,Vehicle
+Human breast model (AB12-07)|1-2,26.0,996.2033125000002,0,0,Vehicle
+Human breast model (AB12-07)|1-2,28.0,859.0186079999999,0,0,Vehicle
+Human breast model (AB12-07)|1-2,30.0,1021.9456530000001,0,0,Vehicle
+Human breast model (AB12-07)|1-2,32.0,1413.068616,0,0,Vehicle
+Human breast model (AB12-07)|1-2,34.0,1662.2782200000004,0,0,Vehicle
+Human breast model (AB12-07)|1-2,36.0,2342.650792,0,0,Vehicle
+Human breast model (AB12-07)|1-2,38.0,2799.1034665,0,0,Vehicle
+Human breast model (AB12-07)|1-3,22.0,314.69089249999996,0,0,Vehicle
+Human breast model (AB12-07)|1-3,24.0,384.97208400000005,0,0,Vehicle
+Human breast model (AB12-07)|1-3,26.0,744.2464884999999,0,0,Vehicle
+Human breast model (AB12-07)|1-3,28.0,896.2278764999999,0,0,Vehicle
+Human breast model (AB12-07)|1-3,30.0,1113.0894389999999,0,0,Vehicle
+Human breast model (AB12-07)|1-3,32.0,1364.0048499999998,0,0,Vehicle
+Human breast model (AB12-07)|1-3,34.0,1589.5047415,0,0,Vehicle
+Human breast model (AB12-07)|1-3,36.0,2015.06424,0,0,Vehicle
+Human breast model (AB12-07)|1-3,38.0,2498.291712,0,0,Vehicle
+Human breast model (AB12-07)|1-4,22.0,312.48298400000004,0,0,Vehicle
+Human breast model (AB12-07)|1-4,24.0,471.75586250000003,0,0,Vehicle
+Human breast model (AB12-07)|1-4,26.0,679.4333875,0,0,Vehicle
+Human breast model (AB12-07)|1-4,28.0,750.9997495,0,0,Vehicle
+Human breast model (AB12-07)|1-4,30.0,689.649664,0,0,Vehicle
+Human breast model (AB12-07)|1-4,32.0,971.6759045,0,0,Vehicle
+Human breast model (AB12-07)|1-4,34.0,1440.9733720000002,0,0,Vehicle
+Human breast model (AB12-07)|1-4,36.0,2150.855394,0,0,Vehicle
+Human breast model (AB12-07)|1-4,38.0,2911.6007359999994,0,0,Vehicle
+Human breast model (AB12-07)|1-5,22.0,217.3334005,0,0,Vehicle
+Human breast model (AB12-07)|1-5,24.0,234.96813199999997,0,0,Vehicle
+Human breast model (AB12-07)|1-5,26.0,496.41861600000004,0,0,Vehicle
+Human breast model (AB12-07)|1-5,28.0,696.5128294999998,0,0,Vehicle
+Human breast model (AB12-07)|1-5,30.0,558.0944304999999,0,0,Vehicle
+Human breast model (AB12-07)|1-5,32.0,778.9111479999999,0,0,Vehicle
+Human breast model (AB12-07)|1-5,34.0,1435.8229889999998,0,0,Vehicle
+Human breast model (AB12-07)|1-5,36.0,1877.4232399999999,0,0,Vehicle
+Human breast model (AB12-07)|1-5,38.0,2219.1393945,0,0,Vehicle
+Human breast model (AB12-07)|1-6,22.0,136.02215500000003,0,0,Vehicle
+Human breast model (AB12-07)|1-6,24.0,234.96668550000004,0,0,Vehicle
+Human breast model (AB12-07)|1-6,26.0,336.3057749999999,0,0,Vehicle
+Human breast model (AB12-07)|1-6,28.0,548.517024,0,0,Vehicle
+Human breast model (AB12-07)|1-6,30.0,616.094618,0,0,Vehicle
+Human breast model (AB12-07)|1-6,32.0,803.8085500000001,0,0,Vehicle
+Human breast model (AB12-07)|1-6,34.0,964.0595000000001,0,0,Vehicle
+Human breast model (AB12-07)|1-6,36.0,1299.29877,0,0,Vehicle
+Human breast model (AB12-07)|1-6,38.0,1326.2955519999998,0,0,Vehicle
+Human breast model (AB12-07)|2-1,22.0,465.6966,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,24.0,484.26741000000004,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,26.0,569.7022975,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,28.0,860.3740989999998,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,30.0,667.8336664999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,32.0,794.925384,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,34.0,800.415,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,36.0,1286.3200319999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-1,38.0,1591.3182879999997,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,22.0,386.871006,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,24.0,735.1595879999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,26.0,595.441728,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,28.0,980.5793919999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,30.0,748.0711665,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,32.0,667.946048,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,34.0,991.2840860000001,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,36.0,1211.9045119999998,1,0,Su120(3D)
+Human breast model (AB12-07)|2-2,38.0,1942.3041839999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,22.0,331.92140800000004,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,24.0,395.75298749999996,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,26.0,558.8112239999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,28.0,597.4001280000001,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,30.0,565.4491200000001,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,32.0,528.868944,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,34.0,605.682198,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,36.0,1017.2252159999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-3,38.0,1124.98944,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,22.0,295.588224,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,24.0,509.57873399999994,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,26.0,578.95375,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,28.0,601.8988499999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,30.0,370.403152,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,32.0,547.0599060000001,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,34.0,593.3759375,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,36.0,851.3722500000002,1,0,Su120(3D)
+Human breast model (AB12-07)|2-4,38.0,1044.5573519999998,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,22.0,233.91742499999998,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,24.0,386.4582125,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,26.0,582.9862785,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,28.0,501.166512,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,30.0,366.24352500000003,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,32.0,513.878742,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,34.0,616.9570859999999,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,36.0,975.7847250000001,1,0,Su120(3D)
+Human breast model (AB12-07)|2-5,38.0,1310.264424,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,22.0,107.452491,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,24.0,227.34909999999996,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,26.0,342.90910799999995,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,28.0,324.651798,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,30.0,302.339358,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,32.0,367.16990699999997,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,34.0,560.826756,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,36.0,938.6117435000001,1,0,Su120(3D)
+Human breast model (AB12-07)|2-6,38.0,1013.1483374999999,1,0,Su120(3D)
+Human breast model (AB12-07)|3-1,22.0,476.54277000000013,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,24.0,615.9704175,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,26.0,715.3597440000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,28.0,736.1004925000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,30.0,472.38474500000007,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,32.0,512.2281505000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,34.0,717.0389820000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,36.0,1367.3613684999998,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-1,38.0,1277.396532,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,22.0,385.09510000000006,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,24.0,542.3734049999999,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,26.0,746.7341700000002,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,28.0,761.3091000000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,30.0,481.18809600000003,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,32.0,632.7673875,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,34.0,779.4143595000002,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,36.0,1056.4106000000002,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-2,38.0,1126.3516319999997,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,22.0,340.68567399999995,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,24.0,446.86695599999996,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,26.0,559.6175585,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,28.0,557.9536999999999,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,30.0,426.8359375,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,32.0,523.7880064999999,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,34.0,599.5007999999999,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,36.0,1112.55507,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-3,38.0,905.1289514999999,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,22.0,277.2294015,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,24.0,451.09492700000004,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,26.0,528.8506185,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,28.0,555.004494,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,30.0,397.717859,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,32.0,413.88087149999996,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,34.0,641.0,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,36.0,874.97901,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-4,38.0,1130.75595,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,22.0,240.10842800000003,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,24.0,358.7112369999999,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,26.0,494.3742375,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,28.0,452.5501939999999,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,30.0,281.4962865,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,32.0,418.12047400000006,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,34.0,449.15232799999995,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,36.0,630.395202,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-5,38.0,934.7023080000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,22.0,105.64981800000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,24.0,259.51561100000004,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,26.0,241.3125,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,28.0,313.128063,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,30.0,312.93359999999996,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,32.0,304.50419999999997,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,34.0,348.87190000000004,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,36.0,519.10794,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|3-6,38.0,752.9017580000001,1,0,Su120(3D) / Su60(4D)
+Human breast model (AB12-07)|4-1,22.0,542.4757170000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,24.0,803.2082875,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,26.0,1079.9525879999997,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,28.0,926.5850879999999,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,30.0,627.0484480000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,32.0,696.0096,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,34.0,658.0609919999998,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,36.0,1053.301827,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-1,38.0,894.1640625,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,22.0,383.03545349999996,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,24.0,508.583593,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,26.0,660.7808000000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,28.0,595.9659055000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,30.0,561.8074000000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,32.0,494.7488880000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,34.0,618.9751165000002,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,36.0,760.0029359999999,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-2,38.0,725.6763810000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,22.0,359.7706635,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,24.0,474.70348800000005,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,26.0,507.1864000000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,28.0,553.07202,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,30.0,463.37850000000003,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,32.0,476.60273600000005,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,34.0,575.7638130000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,36.0,770.5018885,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-3,38.0,571.881635,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,22.0,273.592832,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,24.0,625.65944,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,26.0,614.2640624999999,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,28.0,544.296225,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,30.0,463.15395000000007,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,32.0,533.813056,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,34.0,748.503,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,36.0,845.0910725000001,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-4,38.0,856.446696,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,22.0,247.79850000000002,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,24.0,438.3174705,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,26.0,567.9868359999999,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,28.0,528.31535,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,30.0,398.44121600000005,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,32.0,409.813008,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,34.0,444.4171875,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,36.0,521.24832,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-5,38.0,775.0876589999999,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-6,28.0,14.0732885,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-6,30.0,11.851630000000002,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-6,32.0,17.536191999999996,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-6,34.0,25.731758499999998,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-6,36.0,47.261472000000005,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|4-6,38.0,46.934528,1,0,Su120(3D) / Su60(8D)
+Human breast model (AB12-07)|5-1,22.0,734.4064000000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,24.0,611.9423999999999,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,26.0,640.303776,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,28.0,625.456166,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,30.0,497.43880000000007,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,32.0,596.4615140000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,34.0,742.0309874999999,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,36.0,844.277736,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-1,38.0,743.0443079999999,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,22.0,365.81930000000006,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,24.0,654.956768,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,26.0,620.230656,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,28.0,576.1072,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,30.0,461.96035199999994,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,32.0,650.7996495,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,34.0,729.7714490000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,36.0,826.4366080000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-2,38.0,851.1103999999999,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,22.0,363.81965650000006,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,24.0,327.4929255,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,26.0,330.51738750000004,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,28.0,428.17939200000006,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,30.0,246.26531250000002,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,32.0,357.5766915,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,34.0,354.063024,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,36.0,435.51318600000013,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-3,38.0,454.1218020000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,22.0,267.87797750000004,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,24.0,313.5676275,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,26.0,549.0,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,28.0,547.4280000000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,30.0,441.2401919999999,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,32.0,441.76251300000007,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,34.0,545.1834375000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,36.0,565.8852340000001,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-4,38.0,726.68988,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,22.0,266.225274,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,24.0,401.3068455,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,26.0,528.632157,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,28.0,424.67446400000006,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,30.0,359.434502,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,32.0,421.09375,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,34.0,542.5459199999999,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,36.0,621.2762379999999,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-07)|5-5,38.0,685.9008044999998,1,0,Su120(3D) / Su60(11D)
+Human breast model (AB12-11)|1a-1,14.0,272.6525669999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,16.0,429.73055999999997,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,19.0,616.785575,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,21.0,755.9928359999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,23.0,963.316998,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,26.0,1139.879571,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,28.0,960.1317449999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,30.0,1208.1219254999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,33.0,1615.8933420000003,0,0,Vehicle
+Human breast model (AB12-11)|1a-1,34.0,1698.6552000000001,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,14.0,238.7059255,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,16.0,346.21776,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,19.0,534.130128,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,21.0,585.6296960000001,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,23.0,666.6947279999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,26.0,947.3001374999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,28.0,653.934176,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,30.0,1036.1815625,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,33.0,1131.25,0,0,Vehicle
+Human breast model (AB12-11)|1a-2,34.0,1180.885345,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,14.0,285.40511999999995,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,16.0,330.377224,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,19.0,467.47782900000004,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,21.0,730.6352999999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,23.0,901.1921649999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,26.0,1010.4534799999998,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,28.0,1156.00496,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,30.0,1565.993142,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,33.0,1702.249686,0,0,Vehicle
+Human breast model (AB12-11)|1a-3,34.0,1332.763056,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,14.0,362.1720700000001,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,16.0,465.86861100000004,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,19.0,431.10284800000005,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,21.0,549.99,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,23.0,866.1168499999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,26.0,970.0334,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,28.0,941.481216,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,30.0,1579.418936,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,33.0,2169.584008,0,0,Vehicle
+Human breast model (AB12-11)|1a-4,34.0,1429.81943,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,14.0,151.216846,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,16.0,343.2541499999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,19.0,378.44397599999996,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,21.0,629.9577175000001,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,23.0,765.332712,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,26.0,990.5407330000002,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,28.0,913.8773520000002,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,30.0,1533.976578,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,33.0,1843.4431120000002,0,0,Vehicle
+Human breast model (AB12-11)|1a-5,34.0,1381.1676214999998,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,14.0,69.17103400000002,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,16.0,182.772816,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,19.0,330.8650875,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,21.0,372.0060000000001,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,23.0,866.71695,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,26.0,880.6056249999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,28.0,624.2619659999999,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,30.0,767.936,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,33.0,1034.1832459999998,0,0,Vehicle
+Human breast model (AB12-11)|1a-6,34.0,707.5071135,0,0,Vehicle
+Human breast model (AB12-11)|1b-1,14.0,145.1576,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,16.0,413.77748399999996,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,19.0,586.8668700000001,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,21.0,896.576445,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,23.0,726.3229499999999,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,26.0,595.09125,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,28.0,611.048454,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,30.0,537.939954,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,33.0,725.8138560000001,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-1,34.0,482.59691250000003,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,14.0,209.36920500000002,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,16.0,403.2197505,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,19.0,534.776842,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,21.0,593.1647415,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,23.0,727.19455,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,26.0,652.67863,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,28.0,702.9458095,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,30.0,664.5459149999999,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,33.0,782.4056625000001,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-2,34.0,516.1068379999999,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,14.0,115.47360000000002,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,16.0,240.63599250000001,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,19.0,466.69339499999995,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,21.0,454.50412150000005,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,23.0,535.3278979999999,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,26.0,519.38875,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,28.0,471.8919205000001,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,30.0,597.8258719999999,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,33.0,601.4216879999999,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-3,34.0,551.7369675,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,14.0,232.13805,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,16.0,369.79999999999995,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,19.0,433.11769200000003,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,21.0,446.06064299999997,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,23.0,573.1789060000001,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,26.0,475.111575,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,28.0,455.870912,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,30.0,491.0029275,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,33.0,476.58312500000005,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-4,34.0,386.61126249999995,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,14.0,246.85687500000003,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,16.0,313.99747199999996,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,19.0,371.9332485,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,21.0,282.953916,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,23.0,571.0318515,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,26.0,471.43092,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,28.0,275.959552,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,30.0,500.43625,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,33.0,436.026402,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-5,34.0,363.67595,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,14.0,149.44341299999996,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,16.0,216.26231800000002,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,19.0,333.62675599999994,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,21.0,405.970488,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,23.0,357.6992315000001,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,26.0,452.245696,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,28.0,308.610081,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,30.0,396.4859995,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,33.0,287.80365599999993,1,0,Su60 (14D)
+Human breast model (AB12-11)|1b-6,34.0,335.7665705,1,0,Su60 (14D)
+Human breast model (AB12-11)|1c-1,14.0,274.552192,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,16.0,413.15487999999993,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,19.0,745.85448,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,21.0,686.5834375000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,23.0,779.98765,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,26.0,703.8336644999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,28.0,716.3491005,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,30.0,889.9821,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,33.0,834.4555200000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-1,34.0,513.47439,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,14.0,233.34137099999998,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,16.0,350.47262249999994,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,19.0,490.77256000000006,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,21.0,612.506368,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,23.0,622.7732605,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,26.0,826.8697780000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,28.0,873.9515295000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,30.0,947.1755250000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,33.0,972.3280365000002,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-2,34.0,681.9691645000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,14.0,218.31496799999996,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,16.0,424.25495000000006,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,19.0,489.65771400000006,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,21.0,562.4560335,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,23.0,849.7467000000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,26.0,644.1558974999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,28.0,598.118157,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,30.0,756.5847749999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,33.0,712.8008079999998,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-3,34.0,1116.7642125,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,14.0,197.33030549999998,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,16.0,322.910064,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,19.0,415.529856,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,21.0,493.7243739999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,23.0,549.0090584999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,26.0,730.400994,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,28.0,829.4379319999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,30.0,937.3144225,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,33.0,890.8083,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-4,34.0,750.3488,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,14.0,233.38801250000003,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,16.0,303.15647249999995,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,19.0,413.57926599999996,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,21.0,508.296195,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,23.0,568.2743499999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,26.0,644.6858465000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,28.0,722.6887499999999,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,30.0,922.3906814999998,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,33.0,742.662576,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-5,34.0,1066.161447,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,14.0,50.141228,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,16.0,84.63151050000002,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,19.0,137.5876,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,21.0,240.97411650000004,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,23.0,212.46865799999995,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,26.0,355.9995820000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,28.0,332.8504020000001,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,30.0,301.623168,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,33.0,296.96409600000004,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1c-6,34.0,453.92230800000004,1,0,Ax100 (14D)
+Human breast model (AB12-11)|1f-1,14.0,358.34579550000007,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,16.0,515.1650625,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,19.0,555.625818,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,21.0,494.7228,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,23.0,543.1356179999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,26.0,535.178232,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,28.0,679.0187090000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,30.0,895.4242239999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,33.0,1071.1692585000003,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-1,34.0,1317.7852874999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,14.0,160.13593749999998,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,16.0,286.2233415,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,19.0,539.2224,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,21.0,431.55892,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,23.0,483.0244199999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,26.0,462.3916895000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,28.0,550.2672110000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,30.0,807.5340765,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,33.0,892.6875,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-2,34.0,572.2922500000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,14.0,240.20665799999998,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,16.0,361.088442,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,19.0,451.1035305,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,21.0,468.51693000000006,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,23.0,533.462696,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,26.0,646.9045980000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,28.0,601.0018560000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,30.0,821.30468,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,33.0,1078.1285625,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-3,34.0,781.3247545000002,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,14.0,172.7924135,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,16.0,297.12393399999996,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,19.0,450.953125,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,21.0,467.5442785000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,23.0,430.6640625,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,26.0,439.69520650000004,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,28.0,454.2704999999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,30.0,795.8650205,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,33.0,875.8540905000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-4,34.0,690.402943,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,14.0,232.311522,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,16.0,356.77125,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,19.0,361.3307775,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,21.0,739.5147000000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,23.0,566.5801335,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,26.0,640.8812499999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,28.0,767.069406,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,30.0,955.32525,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,33.0,1666.61064,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-5,34.0,923.9121920000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,14.0,207.259425,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,16.0,296.898536,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,19.0,352.65814649999993,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,21.0,392.19491250000004,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,23.0,440.64000000000004,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,26.0,388.72612799999996,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,28.0,435.8613620000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,30.0,608.446728,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,33.0,882.3232800000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1f-6,34.0,714.760483,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,14.0,332.21190000000007,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,16.0,552.4523999999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,19.0,566.1424125,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,21.0,631.2416029999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,23.0,590.1503265,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,26.0,525.546159,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,28.0,541.9143720000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,30.0,645.053952,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,33.0,838.066036,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-1,34.0,800.3840000000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,14.0,191.1735,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,16.0,375.13111999999995,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,19.0,538.1467064999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,21.0,398.19673600000004,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,23.0,633.9375,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,26.0,564.9835619999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,28.0,517.987624,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,30.0,745.3782719999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,33.0,1106.2497015000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-2,34.0,748.4568239999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,14.0,184.070032,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,16.0,426.8359375,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,19.0,460.8598860000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,21.0,471.65638099999995,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,23.0,523.9884420000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,26.0,532.224,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,28.0,659.5532000000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,30.0,957.8299499999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,33.0,1142.611208,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-3,34.0,1301.6579040000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,14.0,145.23666749999998,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,16.0,332.48,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,19.0,434.88026400000007,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,21.0,550.8831735,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,23.0,401.277656,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,26.0,436.8533760000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,28.0,514.4589990000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,30.0,715.5979845,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,33.0,910.6896959999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-4,34.0,1001.6973,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,14.0,197.219043,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,16.0,359.576112,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,19.0,370.62578349999995,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,21.0,550.3264415,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,23.0,464.16935149999995,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,26.0,486.33510599999994,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,28.0,636.036534,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,30.0,652.8978359999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,33.0,791.1825659999998,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-5,34.0,767.1303045,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,14.0,145.59307649999997,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,16.0,230.82733800000003,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,19.0,350.76546949999994,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,21.0,399.71908350000007,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,23.0,446.98416399999996,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,26.0,533.8748204999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,28.0,395.3161999999999,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,30.0,688.7987280000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,33.0,747.0730745000002,1,0,Su120 (3D)
+Human breast model (AB12-11)|1g-6,34.0,862.8486120000001,1,0,Su120 (3D)
+Human breast model (AB12-11)|1h-1,14.0,273.40530400000006,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,16.0,506.683125,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,19.0,618.4528560000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,21.0,650.978944,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,23.0,543.096792,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,26.0,570.8902255000002,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,28.0,564.7152000000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,30.0,684.6641505,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,33.0,515.024158,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-1,34.0,515.2340389999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,14.0,170.88233849999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,16.0,246.33191650000003,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,19.0,522.2370400000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,21.0,436.82275,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,23.0,433.85121449999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,26.0,388.705,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,28.0,505.8986624999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,30.0,461.6418015000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,33.0,471.5427015000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-2,34.0,351.0898875,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,14.0,250.11423,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,16.0,405.311616,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,19.0,470.0721889999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,21.0,356.137175,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,23.0,535.172512,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,26.0,434.45354399999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,28.0,498.93667199999993,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,30.0,613.3333769999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,33.0,517.7432859999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-3,34.0,468.57103199999995,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,14.0,227.61536,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,16.0,363.065787,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,19.0,430.99258800000007,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,21.0,634.1965739999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,23.0,673.2150959999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,26.0,588.128112,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,28.0,466.9568000000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,30.0,652.851,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,33.0,492.3891875,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-4,34.0,699.2632799999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,14.0,279.87735599999996,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,16.0,476.75468449999994,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,19.0,382.534272,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,21.0,395.25946200000016,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,23.0,444.34892999999994,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,26.0,387.3278340000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,28.0,358.8280535,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,30.0,270.90786199999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,33.0,354.214449,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-5,34.0,373.47019400000005,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,14.0,106.87140000000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,16.0,193.84199999999998,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,19.0,294.34974750000003,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,21.0,304.39335,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,23.0,343.898136,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,26.0,304.092144,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,28.0,296.4285315,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,30.0,350.5177575,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,33.0,389.350962,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB12-11)|1h-6,34.0,457.70508,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB13-06)|1-1,13.0,155.400619,0,0,Vehicle
+Human breast model (AB13-06)|1-1,15.0,298.75736250000006,0,0,Vehicle
+Human breast model (AB13-06)|1-1,18.0,427.2511594999999,0,0,Vehicle
+Human breast model (AB13-06)|1-1,20.0,617.04676,0,0,Vehicle
+Human breast model (AB13-06)|1-1,22.0,747.6624000000002,0,0,Vehicle
+Human breast model (AB13-06)|1-1,25.0,722.5685750000001,0,0,Vehicle
+Human breast model (AB13-06)|1-1,27.0,826.8500250000001,0,0,Vehicle
+Human breast model (AB13-06)|1-1,29.0,1120.745577,0,0,Vehicle
+Human breast model (AB13-06)|1-1,32.0,1287.1043459999999,0,0,Vehicle
+Human breast model (AB13-06)|1-1,34.0,1496.7086079999997,0,0,Vehicle
+Human breast model (AB13-06)|1-2,13.0,194.17604999999998,0,0,Vehicle
+Human breast model (AB13-06)|1-2,15.0,280.383754,0,0,Vehicle
+Human breast model (AB13-06)|1-2,18.0,394.649344,0,0,Vehicle
+Human breast model (AB13-06)|1-2,20.0,492.48504449999996,0,0,Vehicle
+Human breast model (AB13-06)|1-2,22.0,577.519229,0,0,Vehicle
+Human breast model (AB13-06)|1-2,25.0,834.474753,0,0,Vehicle
+Human breast model (AB13-06)|1-2,27.0,955.389456,0,0,Vehicle
+Human breast model (AB13-06)|1-2,29.0,1083.7414175,0,0,Vehicle
+Human breast model (AB13-06)|1-2,32.0,1248.439764,0,0,Vehicle
+Human breast model (AB13-06)|1-2,34.0,1234.359,0,0,Vehicle
+Human breast model (AB13-06)|1-3,13.0,152.43685100000002,0,0,Vehicle
+Human breast model (AB13-06)|1-3,15.0,221.41995,0,0,Vehicle
+Human breast model (AB13-06)|1-3,18.0,297.44347500000003,0,0,Vehicle
+Human breast model (AB13-06)|1-3,20.0,466.1811,0,0,Vehicle
+Human breast model (AB13-06)|1-3,22.0,476.6994045,0,0,Vehicle
+Human breast model (AB13-06)|1-3,25.0,610.52985,0,0,Vehicle
+Human breast model (AB13-06)|1-3,27.0,728.4200940000001,0,0,Vehicle
+Human breast model (AB13-06)|1-3,29.0,822.4841710000001,0,0,Vehicle
+Human breast model (AB13-06)|1-3,32.0,1121.0403749999998,0,0,Vehicle
+Human breast model (AB13-06)|1-3,34.0,1208.279736,0,0,Vehicle
+Human breast model (AB13-06)|1-4,13.0,97.703872,0,0,Vehicle
+Human breast model (AB13-06)|1-4,15.0,136.488168,0,0,Vehicle
+Human breast model (AB13-06)|1-4,18.0,279.85610549999996,0,0,Vehicle
+Human breast model (AB13-06)|1-4,20.0,421.97174999999993,0,0,Vehicle
+Human breast model (AB13-06)|1-4,22.0,510.4537045000001,0,0,Vehicle
+Human breast model (AB13-06)|1-4,25.0,767.745,0,0,Vehicle
+Human breast model (AB13-06)|1-4,27.0,623.6759925,0,0,Vehicle
+Human breast model (AB13-06)|1-4,29.0,860.7990850000001,0,0,Vehicle
+Human breast model (AB13-06)|1-4,32.0,1128.5740125,0,0,Vehicle
+Human breast model (AB13-06)|1-4,34.0,1305.9563605,0,0,Vehicle
+Human breast model (AB13-06)|1-5,13.0,80.51902199999999,0,0,Vehicle
+Human breast model (AB13-06)|1-5,15.0,192.054888,0,0,Vehicle
+Human breast model (AB13-06)|1-5,18.0,303.69666149999995,0,0,Vehicle
+Human breast model (AB13-06)|1-5,20.0,419.4765,0,0,Vehicle
+Human breast model (AB13-06)|1-5,22.0,642.7380959999999,0,0,Vehicle
+Human breast model (AB13-06)|1-5,25.0,772.4022080000001,0,0,Vehicle
+Human breast model (AB13-06)|1-5,27.0,855.3244000000001,0,0,Vehicle
+Human breast model (AB13-06)|1-5,29.0,1007.7150650000001,0,0,Vehicle
+Human breast model (AB13-06)|1-5,32.0,1341.7983875,0,0,Vehicle
+Human breast model (AB13-06)|1-5,34.0,1508.233952,0,0,Vehicle
+Human breast model (AB13-06)|1-6,13.0,52.013501999999995,0,0,Vehicle
+Human breast model (AB13-06)|1-6,15.0,108.758862,0,0,Vehicle
+Human breast model (AB13-06)|1-6,18.0,202.1218,0,0,Vehicle
+Human breast model (AB13-06)|1-6,20.0,263.3330405,0,0,Vehicle
+Human breast model (AB13-06)|1-6,22.0,586.7933975,0,0,Vehicle
+Human breast model (AB13-06)|1-6,25.0,1060.866744,0,0,Vehicle
+Human breast model (AB13-06)|1-6,27.0,1016.3105680000002,0,0,Vehicle
+Human breast model (AB13-06)|1-6,29.0,1041.0717789999999,0,0,Vehicle
+Human breast model (AB13-06)|1-6,32.0,1901.51565,0,0,Vehicle
+Human breast model (AB13-06)|1-6,34.0,2036.0724480000001,0,0,Vehicle
+Human breast model (AB13-06)|3-1,13.0,142.84662949999998,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,15.0,290.069998,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,18.0,430.93929600000007,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,20.0,564.3142499999999,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,22.0,572.7294625,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,25.0,736.0484449999999,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,27.0,717.1870994999999,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,29.0,793.0512425,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,32.0,934.9409040000002,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-1,34.0,1303.3472000000002,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,13.0,197.2465755,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,15.0,232.14363849999998,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,18.0,371.11014,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,20.0,518.134216,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,22.0,642.7719375,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,25.0,772.954776,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,27.0,818.8263090000002,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,29.0,1288.4728094999998,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,32.0,1470.658243,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-2,34.0,1428.0615765,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,13.0,187.1562955,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,15.0,305.48687399999994,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,18.0,361.016357,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,20.0,458.58619799999997,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,22.0,608.739654,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,25.0,542.4212685,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,27.0,568.5568000000001,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,29.0,694.8402825,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,32.0,1214.85312,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-3,34.0,1132.1107875,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,13.0,123.530742,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,15.0,246.43110000000004,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,18.0,382.01602749999995,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,20.0,424.62089999999995,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,22.0,631.224544,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,25.0,692.7648000000002,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,27.0,776.6583525000001,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,29.0,1013.2938664999999,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,32.0,1387.5912,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-4,34.0,1588.125,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,13.0,176.33384600000002,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,15.0,250.016808,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,18.0,408.305613,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,20.0,389.38311699999997,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,22.0,555.399072,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,25.0,767.7445770000002,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,27.0,648.1251909999999,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,29.0,999.047,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,32.0,1203.963876,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-5,34.0,1421.669664,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,13.0,98.905373,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,15.0,208.066408,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,18.0,240.38686500000006,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,20.0,300.6881875,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,22.0,404.522118,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,25.0,431.66038499999996,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,27.0,483.29523200000006,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,29.0,669.6465750000001,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,32.0,1125.0783345,1,0,Su60 (3D)
+Human breast model (AB13-06)|3-6,34.0,1400.98875,1,0,Su60 (3D)
+Human breast model (AB13-06)|4-1,13.0,242.31300000000002,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,15.0,255.44844999999998,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,18.0,370.22647499999994,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,20.0,553.0398140000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,22.0,393.94310399999995,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,25.0,502.2778004999999,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,27.0,488.9616050000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,29.0,568.868229,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,32.0,732.6619200000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-1,34.0,764.364559,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,13.0,138.868344,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,15.0,248.092918,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,18.0,331.24748,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,20.0,541.2922445,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,22.0,553.4193145,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,25.0,712.475186,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,27.0,594.876895,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,29.0,688.18448,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,32.0,748.497006,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-2,34.0,967.5796760000002,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,13.0,143.198055,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,15.0,245.542227,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,18.0,385.40020100000004,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,20.0,458.26208999999994,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,22.0,472.51998000000003,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,25.0,479.28125,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,27.0,449.42812200000003,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,29.0,544.6023660000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,32.0,743.8998060000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-3,34.0,793.4428800000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,13.0,139.075132,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,15.0,219.72895200000002,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,18.0,367.1971875,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,20.0,451.9949849999999,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,22.0,658.48888,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,25.0,549.564576,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,27.0,679.3963679999999,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,29.0,650.183904,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,32.0,829.9291995,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-4,34.0,863.5311359999998,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,13.0,233.1697745,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,15.0,374.1391079999999,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,18.0,386.68345100000005,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,20.0,384.20337000000006,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,22.0,620.5060080000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,25.0,507.77971199999996,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,27.0,471.032982,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,29.0,611.4853579999999,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,32.0,697.3926959999999,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-5,34.0,961.0542,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,13.0,95.63702400000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,15.0,144.01442999999998,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,18.0,267.03270000000003,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,20.0,307.64160000000004,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,22.0,443.510424,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,25.0,439.5953640000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,27.0,439.24581600000005,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,29.0,536.9506160000001,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,32.0,757.9028925,1,0,Su60 (7D)
+Human breast model (AB13-06)|4-6,34.0,871.618176,1,0,Su60 (7D)
+Human breast model (AB13-06)|5-1,13.0,223.44170450000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,15.0,333.30585600000006,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,18.0,413.45022400000005,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,20.0,552.2082395000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,22.0,590.1525945000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,25.0,634.4118,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,27.0,663.6270875,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,29.0,600.4926479999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,32.0,719.4926320000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-1,34.0,862.551018,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,13.0,127.36944850000002,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,15.0,219.72923,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,18.0,403.293275,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,20.0,542.5108650000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,22.0,675.4635115,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,25.0,609.5684759999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,27.0,616.537944,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,29.0,580.8004840000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,32.0,644.7145125,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-2,34.0,889.374621,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,13.0,190.114506,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,15.0,294.248295,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,18.0,441.38016999999996,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,20.0,455.928592,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,22.0,660.5523089999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,25.0,759.24372,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,27.0,627.4941819999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,29.0,621.3231360000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,32.0,624.6290700000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-3,34.0,796.1800000000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,13.0,215.82163800000004,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,15.0,259.0122195,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,18.0,325.95206950000005,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,20.0,454.2693500000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,22.0,515.580714,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,25.0,486.986112,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,27.0,439.5105259999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,29.0,546.798808,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,32.0,539.960994,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-4,34.0,749.125762,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,13.0,126.700798,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,15.0,196.74475200000003,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,18.0,260.82662400000004,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,20.0,358.017275,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,22.0,426.9909180000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,25.0,472.4102249999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,27.0,441.3975999999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,29.0,545.0475554999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,32.0,715.7436125,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-5,34.0,716.4875000000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,13.0,81.86034999999998,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,15.0,168.431555,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,18.0,227.00522500000002,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,20.0,354.6382,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,22.0,372.53512149999995,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,25.0,534.6134999999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,27.0,473.99699200000003,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,29.0,551.5678720000001,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,32.0,645.2421119999999,1,0,Su60 (14D)
+Human breast model (AB13-06)|5-6,34.0,750.8423505000001,1,0,Su60 (14D)
+Human breast model (AB14-05)|1-1,11.0,56.79,0,0,Vehicle
+Human breast model (AB14-05)|1-1,12.0,48.76,0,0,Vehicle
+Human breast model (AB14-05)|1-1,13.0,59.59,0,0,Vehicle
+Human breast model (AB14-05)|1-1,14.0,105.97,0,0,Vehicle
+Human breast model (AB14-05)|1-1,17.0,202.58,0,0,Vehicle
+Human breast model (AB14-05)|1-1,18.0,252.81,0,0,Vehicle
+Human breast model (AB14-05)|1-1,19.0,266.9,0,0,Vehicle
+Human breast model (AB14-05)|1-1,20.0,437.44,0,0,Vehicle
+Human breast model (AB14-05)|1-1,25.0,679.79,0,0,Vehicle
+Human breast model (AB14-05)|1-1,26.0,425.72,0,0,Vehicle
+Human breast model (AB14-05)|1-1,27.0,785.82,0,0,Vehicle
+Human breast model (AB14-05)|1-1,28.0,795.67,0,0,Vehicle
+Human breast model (AB14-05)|1-1,32.0,1101.41,0,0,Vehicle
+Human breast model (AB14-05)|1-1,33.0,1257.28,0,0,Vehicle
+Human breast model (AB14-05)|1-1,34.0,1260.9,0,0,Vehicle
+Human breast model (AB14-05)|1-2,12.0,71.36,0,0,Vehicle
+Human breast model (AB14-05)|1-2,13.0,172.99,0,0,Vehicle
+Human breast model (AB14-05)|1-2,14.0,168.64,0,0,Vehicle
+Human breast model (AB14-05)|1-2,17.0,246.23,0,0,Vehicle
+Human breast model (AB14-05)|1-2,18.0,268.62,0,0,Vehicle
+Human breast model (AB14-05)|1-2,19.0,305.92,0,0,Vehicle
+Human breast model (AB14-05)|1-2,20.0,334.46,0,0,Vehicle
+Human breast model (AB14-05)|1-2,25.0,575.03,0,0,Vehicle
+Human breast model (AB14-05)|1-2,26.0,708.31,0,0,Vehicle
+Human breast model (AB14-05)|1-2,27.0,761.83,0,0,Vehicle
+Human breast model (AB14-05)|1-2,28.0,816.5,0,0,Vehicle
+Human breast model (AB14-05)|1-2,32.0,864.2,0,0,Vehicle
+Human breast model (AB14-05)|1-2,33.0,965.91,0,0,Vehicle
+Human breast model (AB14-05)|1-2,34.0,965.06,0,0,Vehicle
+Human breast model (AB14-05)|1-3,11.0,66.99,0,0,Vehicle
+Human breast model (AB14-05)|1-3,12.0,98.72,0,0,Vehicle
+Human breast model (AB14-05)|1-3,13.0,123.34,0,0,Vehicle
+Human breast model (AB14-05)|1-3,14.0,123.04,0,0,Vehicle
+Human breast model (AB14-05)|1-3,17.0,207.6,0,0,Vehicle
+Human breast model (AB14-05)|1-3,18.0,275.11,0,0,Vehicle
+Human breast model (AB14-05)|1-3,19.0,368.24,0,0,Vehicle
+Human breast model (AB14-05)|1-3,20.0,380.36,0,0,Vehicle
+Human breast model (AB14-05)|1-3,25.0,709.08,0,0,Vehicle
+Human breast model (AB14-05)|1-3,26.0,733.74,0,0,Vehicle
+Human breast model (AB14-05)|1-3,27.0,685.0,0,0,Vehicle
+Human breast model (AB14-05)|1-3,28.0,842.32,0,0,Vehicle
+Human breast model (AB14-05)|1-3,32.0,1121.91,0,0,Vehicle
+Human breast model (AB14-05)|1-3,33.0,1222.6,0,0,Vehicle
+Human breast model (AB14-05)|1-3,34.0,1162.52,0,0,Vehicle
+Human breast model (AB14-05)|1-4,11.0,50.67,0,0,Vehicle
+Human breast model (AB14-05)|1-4,12.0,75.35,0,0,Vehicle
+Human breast model (AB14-05)|1-4,13.0,68.59,0,0,Vehicle
+Human breast model (AB14-05)|1-4,14.0,95.24,0,0,Vehicle
+Human breast model (AB14-05)|1-4,17.0,221.76,0,0,Vehicle
+Human breast model (AB14-05)|1-4,18.0,284.99,0,0,Vehicle
+Human breast model (AB14-05)|1-4,19.0,390.52,0,0,Vehicle
+Human breast model (AB14-05)|1-4,20.0,311.91,0,0,Vehicle
+Human breast model (AB14-05)|1-4,25.0,926.84,0,0,Vehicle
+Human breast model (AB14-05)|1-4,26.0,794.18,0,0,Vehicle
+Human breast model (AB14-05)|1-4,27.0,784.41,0,0,Vehicle
+Human breast model (AB14-05)|1-4,28.0,748.5,0,0,Vehicle
+Human breast model (AB14-05)|1-4,32.0,1008.22,0,0,Vehicle
+Human breast model (AB14-05)|1-4,33.0,1202.47,0,0,Vehicle
+Human breast model (AB14-05)|1-4,34.0,1290.37,0,0,Vehicle
+Human breast model (AB14-05)|1-5,11.0,126.3,0,0,Vehicle
+Human breast model (AB14-05)|1-5,12.0,122.66,0,0,Vehicle
+Human breast model (AB14-05)|1-5,13.0,171.06,0,0,Vehicle
+Human breast model (AB14-05)|1-5,14.0,163.95,0,0,Vehicle
+Human breast model (AB14-05)|1-5,17.0,297.03,0,0,Vehicle
+Human breast model (AB14-05)|1-5,18.0,464.41,0,0,Vehicle
+Human breast model (AB14-05)|1-5,19.0,522.28,0,0,Vehicle
+Human breast model (AB14-05)|1-5,20.0,602.73,0,0,Vehicle
+Human breast model (AB14-05)|1-5,25.0,786.51,0,0,Vehicle
+Human breast model (AB14-05)|1-5,26.0,1069.2,0,0,Vehicle
+Human breast model (AB14-05)|1-5,27.0,948.56,0,0,Vehicle
+Human breast model (AB14-05)|1-5,28.0,1042.96,0,0,Vehicle
+Human breast model (AB14-05)|1-5,32.0,1250.61,0,0,Vehicle
+Human breast model (AB14-05)|1-5,33.0,1353.69,0,0,Vehicle
+Human breast model (AB14-05)|1-5,34.0,1514.43,0,0,Vehicle
+Human breast model (AB14-05)|1-6,11.0,109.08,0,0,Vehicle
+Human breast model (AB14-05)|1-6,12.0,161.68,0,0,Vehicle
+Human breast model (AB14-05)|1-6,13.0,275.71,0,0,Vehicle
+Human breast model (AB14-05)|1-6,14.0,231.21,0,0,Vehicle
+Human breast model (AB14-05)|1-6,17.0,299.63,0,0,Vehicle
+Human breast model (AB14-05)|1-6,18.0,455.69,0,0,Vehicle
+Human breast model (AB14-05)|1-6,19.0,540.0,0,0,Vehicle
+Human breast model (AB14-05)|1-6,20.0,713.76,0,0,Vehicle
+Human breast model (AB14-05)|1-6,25.0,723.82,0,0,Vehicle
+Human breast model (AB14-05)|1-6,26.0,819.05,0,0,Vehicle
+Human breast model (AB14-05)|1-6,27.0,791.57,0,0,Vehicle
+Human breast model (AB14-05)|1-6,28.0,681.34,0,0,Vehicle
+Human breast model (AB14-05)|1-6,32.0,999.44,0,0,Vehicle
+Human breast model (AB14-05)|1-6,33.0,1067.65,0,0,Vehicle
+Human breast model (AB14-05)|1-6,34.0,1132.16,0,0,Vehicle
+Human breast model (AB14-05)|2-1,11.0,43.58,0,0,Vehicle
+Human breast model (AB14-05)|2-1,12.0,79.58,0,0,Vehicle
+Human breast model (AB14-05)|2-1,13.0,76.32,0,0,Vehicle
+Human breast model (AB14-05)|2-1,14.0,92.2,0,0,Vehicle
+Human breast model (AB14-05)|2-1,17.0,218.51,0,0,Vehicle
+Human breast model (AB14-05)|2-1,18.0,213.09,0,0,Vehicle
+Human breast model (AB14-05)|2-1,19.0,230.31,0,0,Vehicle
+Human breast model (AB14-05)|2-2,11.0,52.06,0,0,Vehicle
+Human breast model (AB14-05)|2-2,12.0,78.57,0,0,Vehicle
+Human breast model (AB14-05)|2-2,13.0,100.28,0,0,Vehicle
+Human breast model (AB14-05)|2-2,14.0,126.9,0,0,Vehicle
+Human breast model (AB14-05)|2-2,17.0,203.55,0,0,Vehicle
+Human breast model (AB14-05)|2-2,18.0,229.95,0,0,Vehicle
+Human breast model (AB14-05)|2-2,19.0,317.81,0,0,Vehicle
+Human breast model (AB14-05)|2-3,11.0,79.35,0,0,Vehicle
+Human breast model (AB14-05)|2-3,12.0,73.23,0,0,Vehicle
+Human breast model (AB14-05)|2-3,13.0,101.94,0,0,Vehicle
+Human breast model (AB14-05)|2-3,14.0,111.47,0,0,Vehicle
+Human breast model (AB14-05)|2-3,17.0,275.86,0,0,Vehicle
+Human breast model (AB14-05)|2-3,18.0,292.22,0,0,Vehicle
+Human breast model (AB14-05)|2-3,19.0,359.22,0,0,Vehicle
+Human breast model (AB14-05)|2-4,11.0,107.1,0,0,Vehicle
+Human breast model (AB14-05)|2-4,12.0,99.19,0,0,Vehicle
+Human breast model (AB14-05)|2-4,13.0,163.64,0,0,Vehicle
+Human breast model (AB14-05)|2-4,14.0,149.04,0,0,Vehicle
+Human breast model (AB14-05)|2-4,17.0,296.61,0,0,Vehicle
+Human breast model (AB14-05)|2-4,18.0,510.43,0,0,Vehicle
+Human breast model (AB14-05)|2-4,19.0,403.52,0,0,Vehicle
+Human breast model (AB14-05)|2-5,12.0,51.28,0,0,Vehicle
+Human breast model (AB14-05)|2-5,13.0,166.45,0,0,Vehicle
+Human breast model (AB14-05)|2-5,14.0,131.35,0,0,Vehicle
+Human breast model (AB14-05)|2-5,17.0,213.16,0,0,Vehicle
+Human breast model (AB14-05)|2-5,18.0,352.45,0,0,Vehicle
+Human breast model (AB14-05)|2-5,19.0,514.64,0,0,Vehicle
+Human breast model (AB14-05)|2-6,11.0,142.42,0,0,Vehicle
+Human breast model (AB14-05)|2-6,12.0,147.88,0,0,Vehicle
+Human breast model (AB14-05)|2-6,13.0,202.34,0,0,Vehicle
+Human breast model (AB14-05)|2-6,14.0,189.33,0,0,Vehicle
+Human breast model (AB14-05)|2-6,17.0,333.92,0,0,Vehicle
+Human breast model (AB14-05)|2-6,18.0,542.24,0,0,Vehicle
+Human breast model (AB14-05)|2-6,19.0,543.19,0,0,Vehicle
+Human breast model (AB14-05)|3-1,11.0,74.21,0,0,Vehicle
+Human breast model (AB14-05)|3-1,12.0,69.76,0,0,Vehicle
+Human breast model (AB14-05)|3-1,13.0,102.46,0,0,Vehicle
+Human breast model (AB14-05)|3-1,14.0,137.15,0,0,Vehicle
+Human breast model (AB14-05)|3-1,17.0,196.7,0,0,Vehicle
+Human breast model (AB14-05)|3-1,18.0,256.49,0,0,Vehicle
+Human breast model (AB14-05)|3-1,19.0,348.97,0,0,Vehicle
+Human breast model (AB14-05)|3-2,11.0,46.49,0,0,Vehicle
+Human breast model (AB14-05)|3-2,12.0,66.25,0,0,Vehicle
+Human breast model (AB14-05)|3-2,13.0,98.22,0,0,Vehicle
+Human breast model (AB14-05)|3-2,14.0,62.38,0,0,Vehicle
+Human breast model (AB14-05)|3-2,17.0,202.95,0,0,Vehicle
+Human breast model (AB14-05)|3-2,18.0,260.8,0,0,Vehicle
+Human breast model (AB14-05)|3-2,19.0,336.37,0,0,Vehicle
+Human breast model (AB14-05)|3-3,11.0,41.5,0,0,Vehicle
+Human breast model (AB14-05)|3-3,12.0,76.5,0,0,Vehicle
+Human breast model (AB14-05)|3-3,13.0,80.22,0,0,Vehicle
+Human breast model (AB14-05)|3-3,14.0,71.35,0,0,Vehicle
+Human breast model (AB14-05)|3-3,17.0,174.07,0,0,Vehicle
+Human breast model (AB14-05)|3-3,18.0,218.51,0,0,Vehicle
+Human breast model (AB14-05)|3-3,19.0,190.31,0,0,Vehicle
+Human breast model (AB14-05)|3-4,11.0,71.77,0,0,Vehicle
+Human breast model (AB14-05)|3-4,12.0,202.71,0,0,Vehicle
+Human breast model (AB14-05)|3-4,13.0,88.7,0,0,Vehicle
+Human breast model (AB14-05)|3-4,14.0,245.32,0,0,Vehicle
+Human breast model (AB14-05)|3-4,17.0,361.87,0,0,Vehicle
+Human breast model (AB14-05)|3-4,18.0,423.96,0,0,Vehicle
+Human breast model (AB14-05)|3-4,19.0,457.06,0,0,Vehicle
+Human breast model (AB14-05)|3-5,11.0,20.83,0,0,Vehicle
+Human breast model (AB14-05)|3-5,12.0,74.54,0,0,Vehicle
+Human breast model (AB14-05)|3-5,13.0,108.72,0,0,Vehicle
+Human breast model (AB14-05)|3-5,14.0,158.14,0,0,Vehicle
+Human breast model (AB14-05)|3-5,17.0,229.71,0,0,Vehicle
+Human breast model (AB14-05)|3-5,18.0,315.37,0,0,Vehicle
+Human breast model (AB14-05)|3-5,19.0,479.75,0,0,Vehicle
+Human breast model (AB14-05)|3-6,11.0,132.85,0,0,Vehicle
+Human breast model (AB14-05)|3-6,12.0,102.33,0,0,Vehicle
+Human breast model (AB14-05)|3-6,13.0,173.62,0,0,Vehicle
+Human breast model (AB14-05)|3-6,14.0,159.16,0,0,Vehicle
+Human breast model (AB14-05)|3-6,17.0,338.03,0,0,Vehicle
+Human breast model (AB14-05)|3-6,18.0,365.42,0,0,Vehicle
+Human breast model (AB14-05)|3-6,19.0,572.73,0,0,Vehicle
+Human breast model (AB14-14)|1-1,12.0,114.0425,0,0,Vehicle
+Human breast model (AB14-14)|1-1,14.0,107.19126249999998,0,0,Vehicle
+Human breast model (AB14-14)|1-1,16.0,241.14465000000004,0,0,Vehicle
+Human breast model (AB14-14)|1-1,19.0,245.665536,0,0,Vehicle
+Human breast model (AB14-14)|1-1,21.0,580.105728,0,0,Vehicle
+Human breast model (AB14-14)|1-1,23.0,558.16695,0,0,Vehicle
+Human breast model (AB14-14)|1-1,26.0,911.35454,0,0,Vehicle
+Human breast model (AB14-14)|1-1,28.0,968.1132825000001,0,0,Vehicle
+Human breast model (AB14-14)|1-1,30.0,1305.236222,0,0,Vehicle
+Human breast model (AB14-14)|1-1,33.0,1425.9293460000001,0,0,Vehicle
+Human breast model (AB14-14)|1-1,34.0,1553.7001500000001,0,0,Vehicle
+Human breast model (AB14-14)|1-2,12.0,144.50117399999996,0,0,Vehicle
+Human breast model (AB14-14)|1-2,14.0,146.3749205,0,0,Vehicle
+Human breast model (AB14-14)|1-2,16.0,291.248356,0,0,Vehicle
+Human breast model (AB14-14)|1-2,19.0,410.3859430000001,0,0,Vehicle
+Human breast model (AB14-14)|1-2,21.0,497.1119090000001,0,0,Vehicle
+Human breast model (AB14-14)|1-2,23.0,718.9357174999999,0,0,Vehicle
+Human breast model (AB14-14)|1-2,26.0,962.241427,0,0,Vehicle
+Human breast model (AB14-14)|1-2,28.0,1328.3860395000002,0,0,Vehicle
+Human breast model (AB14-14)|1-2,30.0,1584.2237714999997,0,0,Vehicle
+Human breast model (AB14-14)|1-2,33.0,2084.6826220000003,0,0,Vehicle
+Human breast model (AB14-14)|1-2,34.0,1934.053414,0,0,Vehicle
+Human breast model (AB14-14)|1-3,12.0,193.47343750000002,0,0,Vehicle
+Human breast model (AB14-14)|1-3,14.0,406.92069999999995,0,0,Vehicle
+Human breast model (AB14-14)|1-3,16.0,428.764032,0,0,Vehicle
+Human breast model (AB14-14)|1-3,19.0,682.9987500000001,0,0,Vehicle
+Human breast model (AB14-14)|1-3,21.0,813.4784,0,0,Vehicle
+Human breast model (AB14-14)|1-3,23.0,927.8143875000001,0,0,Vehicle
+Human breast model (AB14-14)|1-3,26.0,1211.291712,0,0,Vehicle
+Human breast model (AB14-14)|1-3,28.0,1387.5982625,0,0,Vehicle
+Human breast model (AB14-14)|1-3,30.0,1617.7134875000004,0,0,Vehicle
+Human breast model (AB14-14)|1-3,33.0,2013.9065234999996,0,0,Vehicle
+Human breast model (AB14-14)|1-3,34.0,2208.0908244999996,0,0,Vehicle
+Human breast model (AB14-14)|1-4,12.0,226.8362445,0,0,Vehicle
+Human breast model (AB14-14)|1-4,14.0,325.93089599999996,0,0,Vehicle
+Human breast model (AB14-14)|1-4,16.0,476.80727399999995,0,0,Vehicle
+Human breast model (AB14-14)|1-4,19.0,698.403566,0,0,Vehicle
+Human breast model (AB14-14)|1-4,21.0,913.6021499999999,0,0,Vehicle
+Human breast model (AB14-14)|1-4,23.0,976.410057,0,0,Vehicle
+Human breast model (AB14-14)|1-4,26.0,1066.992165,0,0,Vehicle
+Human breast model (AB14-14)|1-4,28.0,1557.5986999999998,0,0,Vehicle
+Human breast model (AB14-14)|1-4,30.0,1494.0949905000002,0,0,Vehicle
+Human breast model (AB14-14)|1-4,33.0,2099.057976,0,0,Vehicle
+Human breast model (AB14-14)|1-4,34.0,2547.821794,0,0,Vehicle
+Human breast model (AB14-14)|1-5,12.0,119.93280000000001,0,0,Vehicle
+Human breast model (AB14-14)|1-5,14.0,139.7039895,0,0,Vehicle
+Human breast model (AB14-14)|1-5,16.0,193.03493800000004,0,0,Vehicle
+Human breast model (AB14-14)|1-5,19.0,99.487305,0,0,Vehicle
+Human breast model (AB14-14)|1-5,21.0,264.637534,0,0,Vehicle
+Human breast model (AB14-14)|1-5,23.0,294.349199,0,0,Vehicle
+Human breast model (AB14-14)|1-5,26.0,456.86457199999995,0,0,Vehicle
+Human breast model (AB14-14)|1-5,28.0,607.5024299999999,0,0,Vehicle
+Human breast model (AB14-14)|1-5,30.0,742.494897,0,0,Vehicle
+Human breast model (AB14-14)|1-5,33.0,953.480484,0,0,Vehicle
+Human breast model (AB14-14)|1-5,34.0,1240.4602840000002,0,0,Vehicle
+Human breast model (AB14-14)|1-6,12.0,182.71625650000001,0,0,Vehicle
+Human breast model (AB14-14)|1-6,14.0,193.74080000000006,0,0,Vehicle
+Human breast model (AB14-14)|1-6,16.0,393.636469,0,0,Vehicle
+Human breast model (AB14-14)|1-6,19.0,545.5874475,0,0,Vehicle
+Human breast model (AB14-14)|1-6,21.0,691.7711599999999,0,0,Vehicle
+Human breast model (AB14-14)|1-6,23.0,929.9215955,0,0,Vehicle
+Human breast model (AB14-14)|1-6,26.0,1063.7662364999999,0,0,Vehicle
+Human breast model (AB14-14)|1-6,28.0,1369.190628,0,0,Vehicle
+Human breast model (AB14-14)|1-6,30.0,1542.2454405000003,0,0,Vehicle
+Human breast model (AB14-14)|1-6,33.0,1919.1253005000003,0,0,Vehicle
+Human breast model (AB14-14)|1-6,34.0,1834.7324289999997,0,0,Vehicle
+Human breast model (AB14-14)|1-7,12.0,145.251306,0,0,Vehicle
+Human breast model (AB14-14)|1-7,14.0,161.978304,0,0,Vehicle
+Human breast model (AB14-14)|1-7,16.0,172.663612,0,0,Vehicle
+Human breast model (AB14-14)|1-7,19.0,247.49963200000002,0,0,Vehicle
+Human breast model (AB14-14)|1-7,21.0,611.4998855,0,0,Vehicle
+Human breast model (AB14-14)|1-7,23.0,682.2080460000001,0,0,Vehicle
+Human breast model (AB14-14)|1-7,26.0,1047.1320580000001,0,0,Vehicle
+Human breast model (AB14-14)|1-7,28.0,1274.6933145,0,0,Vehicle
+Human breast model (AB14-14)|1-7,30.0,1527.078132,0,0,Vehicle
+Human breast model (AB14-14)|1-7,33.0,1711.0052490000003,0,0,Vehicle
+Human breast model (AB14-14)|1-7,34.0,1672.8825499999998,0,0,Vehicle
+Human breast model (AB14-14)|1-8,12.0,138.58292699999998,0,0,Vehicle
+Human breast model (AB14-14)|1-8,14.0,210.6319875,0,0,Vehicle
+Human breast model (AB14-14)|1-8,16.0,344.97975999999994,0,0,Vehicle
+Human breast model (AB14-14)|1-8,19.0,422.13652,0,0,Vehicle
+Human breast model (AB14-14)|1-8,21.0,794.986582,0,0,Vehicle
+Human breast model (AB14-14)|1-8,23.0,774.5919999999999,0,0,Vehicle
+Human breast model (AB14-14)|1-8,26.0,1155.5758080000003,0,0,Vehicle
+Human breast model (AB14-14)|1-8,28.0,1682.542206,0,0,Vehicle
+Human breast model (AB14-14)|1-8,30.0,1867.220845,0,0,Vehicle
+Human breast model (AB14-14)|1-8,33.0,2176.043616,0,0,Vehicle
+Human breast model (AB14-14)|1-8,34.0,1544.1250815000003,0,0,Vehicle
+Human breast model (AB14-14)|1-9,12.0,145.703125,0,0,Vehicle
+Human breast model (AB14-14)|1-9,14.0,170.27222400000002,0,0,Vehicle
+Human breast model (AB14-14)|1-9,16.0,354.86480700000004,0,0,Vehicle
+Human breast model (AB14-14)|1-9,19.0,556.4209454999999,0,0,Vehicle
+Human breast model (AB14-14)|1-9,21.0,608.5117125,0,0,Vehicle
+Human breast model (AB14-14)|1-9,23.0,776.40255,0,0,Vehicle
+Human breast model (AB14-14)|1-9,26.0,906.2779,0,0,Vehicle
+Human breast model (AB14-14)|1-9,28.0,1237.3730999999998,0,0,Vehicle
+Human breast model (AB14-14)|1-9,30.0,1740.8284245,0,0,Vehicle
+Human breast model (AB14-14)|1-9,33.0,2213.3935239999996,0,0,Vehicle
+Human breast model (AB14-14)|1-9,34.0,2424.845808000001,0,0,Vehicle
+Human breast model (AB14-14)|2-1,12.0,99.65788049999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,14.0,143.0916435,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,16.0,185.00469999999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,19.0,244.03882500000003,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,21.0,376.64396999999997,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,23.0,318.6939015000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,26.0,339.706872,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,28.0,397.4046225,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,30.0,773.203316,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,33.0,685.480892,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-1,34.0,667.2345280000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,12.0,147.700503,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,14.0,221.01196800000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,16.0,369.42784700000004,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,19.0,569.860148,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,21.0,636.358434,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,23.0,603.6644464999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,26.0,739.470124,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,28.0,759.0966480000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,30.0,1077.148919,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,33.0,1230.0998399999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-2,34.0,1278.111835,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,12.0,68.17524449999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,14.0,227.43063999999998,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,16.0,128.410584,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,19.0,407.9152,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,21.0,265.448568,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,23.0,433.92090299999995,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,26.0,598.8094000000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,28.0,789.6533380000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,30.0,898.185216,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,33.0,1034.7818895,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-3,34.0,1681.3564405,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,12.0,259.69012200000003,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,14.0,385.109375,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,16.0,608.8305125,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,19.0,698.974245,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,21.0,802.999296,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,23.0,768.5067724999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,26.0,992.9367000000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,28.0,1074.24,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,30.0,1304.2133999999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,33.0,1678.9858559999998,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-4,34.0,1561.3171200000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,12.0,216.43200000000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,14.0,186.8567175,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,16.0,255.69173849999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,19.0,431.73182249999996,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,21.0,574.9341434999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,23.0,657.408859,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,26.0,723.2675840000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,28.0,926.2732955000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,30.0,1349.432442,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,33.0,1611.755873,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-5,34.0,1408.2829439999998,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,12.0,208.59376350000005,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,14.0,320.315592,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,16.0,512.7659349999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,19.0,680.434216,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,21.0,828.2168,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,23.0,736.8008624999999,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,26.0,711.749376,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,28.0,886.5736870000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,30.0,1224.7958159999998,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,33.0,1575.0377654999998,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-6,34.0,1805.4805679999997,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,12.0,87.37875000000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,14.0,108.6069905,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,16.0,183.633184,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,19.0,283.5732655,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,21.0,370.5245775,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,23.0,366.4581375000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,26.0,514.9307835,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,28.0,690.5792640000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,30.0,812.2908690000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,33.0,1030.949973,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-7,34.0,1421.8537760000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,12.0,50.479408,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,14.0,47.212152,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,16.0,75.60037500000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,19.0,113.68900800000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,21.0,141.57180000000002,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,23.0,133.871616,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,26.0,164.442824,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,28.0,219.05137799999997,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,30.0,465.0640020000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,33.0,603.235467,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-8,34.0,492.24255999999997,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,12.0,176.304125,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,14.0,213.6618,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,16.0,327.51150200000006,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,19.0,539.60615,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,21.0,687.312954,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,23.0,736.4569410000001,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,26.0,763.171875,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,28.0,1028.2925835,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,30.0,1305.1249704999998,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,33.0,1540.1672399999998,1,0,Su60 (3D)
+Human breast model (AB14-14)|2-9,34.0,1197.9238319999997,1,0,Su60 (3D)
+Human breast model (AB14-14)|3-1,12.0,215.211825,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,14.0,243.89985199999998,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,16.0,407.7374045,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,19.0,580.3674414999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,21.0,599.4358159999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,23.0,670.164768,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,26.0,721.1642420000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,28.0,853.2163215,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,30.0,1249.421112,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,33.0,1399.4669999999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-1,34.0,1665.4705999999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,12.0,361.691026,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,14.0,436.1766345,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,16.0,562.3969195000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,19.0,718.3345835000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,21.0,841.2979180000002,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,23.0,913.642583,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,26.0,785.81725,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,28.0,1046.09375,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,30.0,1310.4586080000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,33.0,1430.9848525,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-2,34.0,1449.5890500000003,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,12.0,168.1272855,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,14.0,222.39405000000002,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,16.0,389.44918400000006,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,19.0,674.575,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,21.0,783.812,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,23.0,742.7415600000002,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,26.0,794.271744,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,28.0,837.714312,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,30.0,1149.7616625,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,33.0,1521.1524249999998,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-3,34.0,1158.176936,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,12.0,231.97399650000003,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,14.0,196.42184099999997,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,16.0,288.54143999999997,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,19.0,403.01363200000003,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,21.0,548.1356265000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,23.0,503.990505,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,26.0,1068.481535,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,28.0,680.2983585,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,30.0,925.5426199999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,33.0,1160.4482415,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-8,34.0,1381.1193165000002,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,12.0,63.664328,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,14.0,250.23551999999998,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,16.0,154.38110849999998,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,19.0,300.131875,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,21.0,353.07195,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,23.0,464.6630500000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,26.0,538.5338045000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,28.0,665.0138880000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,30.0,887.1851065,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,33.0,1300.81824,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-5,34.0,1326.2322375,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,12.0,110.88,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,14.0,90.161806,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,16.0,125.43319800000003,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,19.0,242.63293250000004,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,21.0,303.99249100000003,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,23.0,348.941736,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,26.0,430.303104,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,28.0,506.74423099999996,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,30.0,796.64396,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,33.0,991.6506874999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-6,34.0,1127.0800300000003,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,12.0,190.512,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,14.0,194.777088,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,16.0,318.79656,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,19.0,458.0791065,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,21.0,567.7642619999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,23.0,643.3744429999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,26.0,599.796516,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,28.0,843.3132150000002,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,30.0,958.574902,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,33.0,1210.061409,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-7,34.0,1115.4024875,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,12.0,95.30670499999998,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,14.0,134.337817,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,16.0,334.038978,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,19.0,538.460019,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,21.0,527.4752000000001,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,23.0,755.010652,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,26.0,655.7344719999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,28.0,820.2772709999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,30.0,1017.510012,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,33.0,1168.2840314999999,1,0,Su120 (3D)
+Human breast model (AB14-14)|3-9,34.0,1236.5148440000003,1,0,Su120 (3D)
+Human breast model (AB14-14)|4-1,12.0,77.7924,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,14.0,195.16464000000002,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,16.0,214.27660799999998,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,19.0,460.463144,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,21.0,491.13293600000003,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,23.0,481.01624999999996,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,26.0,450.64369,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,28.0,597.5148735000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,30.0,644.4360000000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,33.0,749.1890834999998,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-1,34.0,749.3761099999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,12.0,39.478264,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,14.0,28.901375999999996,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,16.0,69.7991695,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,19.0,117.366183,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,21.0,156.552704,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,23.0,165.30884999999998,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,26.0,167.73120000000003,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,28.0,193.70042999999998,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,30.0,289.8500605,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,33.0,382.8922965,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-2,34.0,282.80781199999996,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,12.0,169.08842700000002,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,14.0,196.18171649999996,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,16.0,235.81786800000003,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,19.0,234.208998,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,21.0,350.776096,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,23.0,570.1542760000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,26.0,481.2608625,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,28.0,528.211558,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,30.0,706.4582039999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,33.0,768.3990599999998,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-3,34.0,819.849411,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,12.0,102.75262,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,14.0,134.755684,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,16.0,143.607762,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,19.0,312.7016295,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,21.0,435.7424020000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,23.0,518.3579340000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,26.0,537.133088,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,28.0,367.42183200000005,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,30.0,610.1668405000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,33.0,618.062414,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-4,34.0,722.8756604999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,12.0,108.41400449999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,14.0,172.27422449999997,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,16.0,342.1122480000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,19.0,532.185633,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,21.0,580.8837399999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,23.0,605.3670879999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,26.0,556.5039759999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,28.0,692.7728715,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,30.0,851.7461040000002,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,33.0,694.350288,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-5,34.0,877.212,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,12.0,268.133023,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,14.0,247.938934,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,16.0,483.8284555,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,19.0,719.345,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,21.0,746.7418665,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,23.0,1007.8125,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,26.0,700.6787999999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,28.0,818.308798,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,30.0,871.243776,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,33.0,1029.144576,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-6,34.0,847.9890000000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,12.0,390.383704,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,14.0,279.05382399999996,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,16.0,477.26449999999994,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,19.0,662.7776749999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,21.0,655.6094720000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,23.0,802.9474695,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,26.0,820.4920460000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,28.0,1005.7546859999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,30.0,897.524784,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,33.0,984.615966,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-7,34.0,1055.4727320000002,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,12.0,224.9532825,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,14.0,306.104832,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,16.0,399.59681300000005,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,19.0,587.5092559999998,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,21.0,597.9814200000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,23.0,698.985,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,26.0,605.414412,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,28.0,731.6453375,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,30.0,809.6494124999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,33.0,972.6400480000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-8,34.0,1027.173888,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,12.0,190.389114,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,14.0,183.95442450000002,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,16.0,351.34288799999996,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,19.0,394.03988400000003,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,21.0,556.5132,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,23.0,637.497056,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,26.0,430.5509375,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,28.0,540.570456,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,30.0,709.2702374999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,33.0,857.2015755000001,1,0,Su60 (14D)
+Human breast model (AB14-14)|4-9,34.0,597.4911539999999,1,0,Su60 (14D)
+Human breast model (AB14-14)|5-1,12.0,57.359081999999994,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,14.0,63.366826499999995,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,16.0,69.57971900000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,19.0,138.356632,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,21.0,144.38398800000002,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,23.0,196.859904,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,26.0,341.088608,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,28.0,313.0875,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,30.0,395.4540295,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,33.0,480.507606,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-1,34.0,567.8628125,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,12.0,231.81149999999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,14.0,332.7432665,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,16.0,399.58381599999996,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,19.0,727.4334720000002,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,21.0,897.0005274999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,23.0,750.7600000000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,26.0,774.5291750000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,28.0,857.504252,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,30.0,900.3037589999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,33.0,886.419425,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-2,34.0,699.6017654999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,12.0,36.236475,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,14.0,63.77349600000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,16.0,125.12112750000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,19.0,208.30566399999998,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,21.0,386.5855409999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,23.0,434.3825729999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,26.0,298.97947800000003,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,28.0,346.426791,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,30.0,415.264875,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,33.0,445.5922635,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-3,34.0,486.13836799999996,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,12.0,157.580374,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,14.0,277.547448,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,16.0,324.719244,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,19.0,527.539248,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,21.0,568.6842,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,23.0,678.8518359999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,26.0,492.188675,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,28.0,515.3197954999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,30.0,542.7194579999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,33.0,526.7813999999998,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-4,34.0,629.413722,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,12.0,202.37,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,14.0,224.45884800000002,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,16.0,431.616922,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,19.0,589.0,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,21.0,699.2632799999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,23.0,726.06627,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,26.0,681.7564140000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,28.0,635.4973749999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,30.0,673.0924379999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,33.0,662.192224,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-5,34.0,696.4097279999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,12.0,268.12332449999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,14.0,327.89585,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,16.0,500.578056,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,19.0,644.876046,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,21.0,626.4819439999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,23.0,649.0518925000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,26.0,690.9471499999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,28.0,637.5625,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,30.0,818.9565020000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,33.0,917.1957904999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-6,34.0,911.0901759999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,12.0,187.888424,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,14.0,221.436982,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,16.0,294.1892095,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,19.0,317.92280949999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,21.0,530.480799,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,23.0,579.3344220000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,26.0,507.6918,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,28.0,718.4320639999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,30.0,683.1988954999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,33.0,778.07115,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-7,34.0,785.70496,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,12.0,120.29798400000003,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,14.0,150.87582050000003,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,16.0,480.12808699999994,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,19.0,390.83091300000007,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,21.0,582.192384,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,23.0,471.07223999999997,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,26.0,492.726762,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,28.0,509.55208799999986,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,30.0,662.2694244999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,33.0,627.3683625,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-8,34.0,653.7824999999999,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,12.0,135.33003000000002,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,14.0,128.2124745,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,16.0,292.20483600000006,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,19.0,463.14578149999994,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,21.0,501.264643,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,23.0,503.436569,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,26.0,619.8539625000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,28.0,600.6681655,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,30.0,701.4837600000001,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,33.0,663.3573985,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|5-9,34.0,788.362632,1,0,Su120 (3D) / Su60 (11D)
+Human breast model (AB14-14)|6-1,12.0,240.54078949999996,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,14.0,357.3644479999999,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,16.0,479.1044059999999,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,19.0,738.767,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,21.0,886.889952,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,23.0,925.82884,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,26.0,1171.48284,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,28.0,1435.414896,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,30.0,1584.8183499999998,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,33.0,1968.2558775,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-1,34.0,2030.1655499999997,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,12.0,92.49363200000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,14.0,113.88627199999999,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,16.0,164.16746500000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,19.0,319.92505200000005,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,21.0,460.76018099999993,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,23.0,532.8704429999999,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,26.0,769.824113,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,28.0,670.9072894999999,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,30.0,1054.6254000000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,33.0,1134.016307,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-2,34.0,1177.3647270000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,12.0,165.2993335,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,14.0,432.5594545000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,16.0,471.99680000000006,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,19.0,644.8733125,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,21.0,778.6138249999999,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,23.0,1051.8173120000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,26.0,1189.2515984999998,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,28.0,1470.7575000000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,30.0,1653.6233140000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,33.0,2059.8857585,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-3,34.0,1861.303808,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,12.0,110.023515,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,14.0,123.016704,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,16.0,162.1049275,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,19.0,194.0806955,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,21.0,237.26549699999998,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,23.0,340.1392725,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,26.0,408.9232625,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,28.0,580.995625,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,30.0,751.217325,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,33.0,814.3855020000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-4,34.0,1096.35624,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,12.0,282.6676255,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,14.0,376.5015,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,16.0,524.9222945,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,19.0,388.56439200000005,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,21.0,720.0953255000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,23.0,910.001433,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,26.0,1192.2949999999998,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,28.0,1704.0519920000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,30.0,2287.125617,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,33.0,2071.8827635,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-5,34.0,2682.5972669999996,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,12.0,146.83685400000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,14.0,237.39880200000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,16.0,338.350944,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,19.0,491.25900600000006,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,21.0,568.0360615000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,23.0,767.8838475000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,26.0,861.2512240000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,28.0,1033.6154975,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,30.0,1181.8068400000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,33.0,1379.45916,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-6,34.0,1558.4416380000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,12.0,210.20640300000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,14.0,259.446208,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,16.0,464.933952,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,19.0,593.0490690000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,21.0,673.6204305000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,23.0,839.08629,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,26.0,1269.388068,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,28.0,1099.429832,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,30.0,1321.8056125,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,33.0,1716.1273275,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-7,34.0,1544.43668,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,12.0,198.81333,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,14.0,234.03193799999997,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,16.0,359.65414999999996,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,19.0,521.7718000000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,21.0,732.715949,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,23.0,819.6568140000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,26.0,1045.6920320000002,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,28.0,1298.3726000000001,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,30.0,1601.4428699999999,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,33.0,1998.4464775,1,0,Ax100 (3D)
+Human breast model (AB14-14)|6-8,34.0,2133.8698830000003,1,0,Ax100 (3D)
+Human breast model (AB14-14)|7-1,12.0,72.8327925,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,14.0,61.40209599999999,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,16.0,90.2920885,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,19.0,174.8525135,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,21.0,180.37100700000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,23.0,342.4575665000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,26.0,233.010728,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,28.0,439.83,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,30.0,845.2046315,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,33.0,1107.3352900000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-1,34.0,1297.8046729999999,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,12.0,121.03076800000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,14.0,222.81480000000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,16.0,284.36042199999997,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,19.0,384.83482799999996,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,21.0,415.0580625,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,23.0,523.9363350000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,26.0,567.9638999999999,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,28.0,623.5366140000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,30.0,1006.0708999999999,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,33.0,976.9370269999998,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-2,34.0,759.86211,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,12.0,49.306290000000004,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,14.0,86.80092299999998,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,16.0,197.08969499999998,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,19.0,323.375904,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,21.0,331.547724,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,23.0,456.95656799999995,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,26.0,482.1310875,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,28.0,905.263464,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,30.0,1038.9873125,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,33.0,1138.6880000000003,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-3,34.0,1338.1856,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,12.0,217.1234,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,14.0,280.078656,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,16.0,439.9787790000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,19.0,605.548958,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,21.0,768.5199359999999,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,23.0,1011.3415680000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,26.0,901.2353625000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,28.0,1332.6654690000003,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,30.0,1804.2248720000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,33.0,2354.295456,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-4,34.0,1814.1646159999998,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,12.0,255.92479999999998,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,14.0,278.215983,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,16.0,534.957696,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,19.0,752.4600230000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,21.0,823.4302205000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,23.0,1093.3137,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,26.0,1078.8970984999999,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,28.0,1493.548812,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,30.0,1719.4640000000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,33.0,1868.4808999999996,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-5,34.0,2018.1000000000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,12.0,214.174492,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,14.0,273.66681600000004,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,16.0,455.95970200000005,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,19.0,642.9684480000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,21.0,887.2403670000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,23.0,1147.8522195,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,26.0,1184.519125,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,28.0,1584.8818424999997,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,30.0,1663.324375,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,33.0,1919.1680999999996,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-6,34.0,1996.24032,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,12.0,160.077594,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,14.0,269.04969000000006,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,16.0,363.65715249999994,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,19.0,521.5034375,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,21.0,795.392112,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,23.0,931.173096,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,26.0,1058.6670749999998,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,28.0,1388.9411129999996,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,30.0,1536.533858,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,33.0,1876.200651,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-7,34.0,2140.539264,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,12.0,198.72158849999997,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,14.0,196.628796,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,16.0,301.01333400000004,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,19.0,496.89343799999995,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,21.0,575.4728075,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,23.0,676.904375,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,26.0,628.618484,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,28.0,813.8485200000001,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,30.0,1102.548872,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,33.0,1279.1150530000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|7-8,34.0,1275.7370600000002,1,0,Ax200 (3D)
+Human breast model (AB14-14)|8-1,12.0,205.11968400000003,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,14.0,273.47819400000003,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,16.0,379.04499999999996,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,19.0,605.7035460000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,21.0,528.8090659999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,23.0,633.8677375000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,26.0,823.7604375,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,28.0,1034.6359309999998,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,30.0,1332.1278000000002,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,33.0,1195.141312,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-1,34.0,1478.9705535,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,12.0,81.5022,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,14.0,190.36312099999998,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,16.0,333.12241750000004,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,19.0,642.4109235,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,21.0,523.215432,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,23.0,632.0429999999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,26.0,954.2340720000002,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,28.0,950.7880439999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,30.0,1270.9616039999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,33.0,1624.7144925,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-2,34.0,1433.0746800000002,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,12.0,148.78125,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,14.0,191.3200835,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,16.0,305.093484,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,19.0,504.1932479999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,21.0,574.081738,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,23.0,865.4752440000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,26.0,894.7243935000002,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,28.0,1023.723974,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,30.0,1362.375684,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,33.0,1386.8176,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-3,34.0,1643.366,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,12.0,255.968262,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,14.0,405.31893749999995,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,16.0,516.4133119999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,19.0,755.1599039999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,21.0,979.4829000000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,23.0,1073.782072,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,26.0,1385.1,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,28.0,1784.2590615,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,30.0,2077.4008125,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,33.0,2100.8511000000003,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-4,34.0,2179.092634,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,12.0,50.90328,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,14.0,209.33718749999997,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,16.0,282.26684200000005,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,19.0,168.422996,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,21.0,435.68830799999995,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,23.0,615.195,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,26.0,700.678314,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,28.0,719.5644719999998,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,30.0,1181.6456,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,33.0,1268.1214974999998,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-5,34.0,1262.3569920000002,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,12.0,155.083764,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,14.0,237.405,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,16.0,322.757511,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,19.0,514.126848,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,21.0,536.3799815,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,23.0,648.1516159999999,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,26.0,893.2068320000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,28.0,976.8396825,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,30.0,1462.4236055000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,33.0,1486.2240759999997,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-6,34.0,1784.133216,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,12.0,141.49395,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,14.0,101.2677435,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,16.0,344.99375000000003,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,19.0,359.9437185,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,21.0,452.21118250000006,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,23.0,572.7402,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,26.0,706.315008,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,28.0,907.742,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,30.0,1091.0315520000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,33.0,1361.2913124999998,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-7,34.0,961.486848,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,12.0,74.25855,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,14.0,147.312548,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,16.0,275.3095205,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,19.0,326.57,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,21.0,481.71671249999997,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,23.0,520.76105,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,26.0,623.9883599999998,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,28.0,768.608523,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,30.0,971.1401920000001,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,33.0,1132.022736,1,0,Ax100 (14D)
+Human breast model (AB14-14)|8-8,34.0,1118.24044,1,0,Ax100 (14D)
+Human breast model (AB14-14)|9-1,12.0,252.444672,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,14.0,273.31068150000004,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,16.0,397.9020499999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,19.0,775.028736,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,21.0,881.249413,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,23.0,940.7762220000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,26.0,1014.2258139999998,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,28.0,1348.5526499999996,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,30.0,1497.6650960000002,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,33.0,1549.0358999999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-1,34.0,1451.390976,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,12.0,76.90480199999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,14.0,201.515699,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,16.0,242.79264999999998,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,19.0,352.149525,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,21.0,540.5975,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,23.0,613.71805,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,26.0,718.2290925,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,28.0,966.5651519999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,30.0,1061.967752,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,33.0,1280.2628,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-2,34.0,1325.2889519999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,12.0,113.8143195,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,14.0,191.1014945,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,16.0,320.03795249999996,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,19.0,510.40289999999993,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,21.0,542.8199745,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,23.0,763.7362785000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,26.0,711.3571785,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,28.0,931.532076,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,30.0,1165.2549999999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,33.0,1143.105696,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-3,34.0,1159.9872000000003,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,12.0,166.129992,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,14.0,314.37310499999995,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,16.0,368.07207800000003,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,19.0,618.033325,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,21.0,702.9145600000002,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,23.0,1005.230718,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,26.0,1119.6928485,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,28.0,1369.9507440000002,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,30.0,1868.143576,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,33.0,1996.9778519999998,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-4,34.0,1812.514816,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,12.0,415.68842149999995,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,14.0,488.0575645,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,16.0,570.4822305,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,19.0,633.450272,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,21.0,937.9305355,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,23.0,1049.0727419999998,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,26.0,1261.44,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,28.0,1264.8739659999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,30.0,1324.0704,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,33.0,1519.3332,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-5,34.0,1931.6800010000002,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,12.0,45.538416000000005,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,14.0,61.960712,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,16.0,105.70796650000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,19.0,139.264,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,21.0,205.48850400000003,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,23.0,216.8583845,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,26.0,369.56648449999994,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,28.0,412.2854719999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,30.0,540.4556919999999,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,33.0,665.64,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-6,34.0,585.6864,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,12.0,197.09625,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,14.0,248.19973750000003,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,16.0,315.65560600000003,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,19.0,511.615104,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,21.0,644.446628,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,23.0,684.3445515000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,26.0,934.9437555000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,28.0,1064.753536,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,30.0,1154.609154,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,33.0,1360.0659765000005,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-7,34.0,1856.859893,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,12.0,62.490378,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,14.0,47.717148,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,16.0,96.56363799999998,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,19.0,352.7168000000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,21.0,500.10874199999995,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,23.0,617.7289490000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,26.0,696.2556665000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,28.0,889.0254990000001,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,30.0,1051.3875,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,33.0,1263.5166059999997,1,0,Ax200 (3D) / Ax100 (11D)
+Human breast model (AB14-14)|9-8,34.0,1254.7223999999999,1,0,Ax200 (3D) / Ax100 (11D)
