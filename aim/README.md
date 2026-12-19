@@ -1,40 +1,32 @@
 # Aim experiment application
 
-This project uses [Aim](https://github.com/aimhubio/aim), an established open-source ML experiment tracking application, as its visual experiment explorer. MLflow remains the authoritative experiment/artifact store. Aim receives a separate converted copy of existing MLflow runs.
+This project uses [Aim](https://github.com/aimhubio/aim), an established open-source experiment-tracking application, as its visual experiment explorer. MLflow remains the authoritative experiment and artifact store. Aim receives a separate copy of MLflow runs in its own persistent repository.
 
 ## Why Aim
 
-Aim provides native metric explorers, run grouping, aggregation, parameter-aware filtering, scatter plots, and parallel-coordinate comparisons. The project has one neural sequence architecture (GRU) plus classical reference baselines; these must remain separate comparison categories.
+Aim provides native metric explorers, run grouping, aggregation, parameter-aware filtering, scatter plots, and parallel-coordinate comparisons. This is a standard application interface rather than a project-specific dashboard.
 
-## Local deployment
+The comparison categories are deliberately separate:
 
-Build with Docker:
+- **Neural sequence architecture:** GRU (currently the only deep recurrent architecture implemented).
+- **Classical reference baselines:** Gompertz, persistence, and exponential extrapolation.
 
-```bash
-docker build -f aim/Dockerfile -t tumor-growth-aim .
-```
+The classical methods are useful sanity checks; they cannot establish that GRU is the best neural architecture. A fair neural comparison requires GRU, LSTM, and vanilla RNN on identical experiment-held-out splits, input windows, forecast horizons, preprocessing, and comparable tuning budgets.
 
-Create an Aim repository and import existing MLflow runs:
+## Deployment
 
-```bash
-mkdir -p aim-data
-docker run --rm --network host -v "$PWD/aim-data:/aimdata" -w /aimdata tumor-growth-aim init
-docker run --rm --network host -v "$PWD/aim-data:/aimdata" -w /aimdata tumor-growth-aim convert mlflow --tracking_uri http://127.0.0.1:5000
-```
+The DL380 deployment is managed through the private operations repository. The application binds to the home LAN interface on port 43800, and uses persistent data under `/home/harwale/aim/tumor-growth/.aim`.
 
-Run the application:
+The Docker image is built from `aim/Dockerfile`. It uses the official Aim application and a small compatibility shim for Aim 3.29.1's legacy MLflow client call.
 
-```bash
-docker run -d --name tumor-growth-aim --network host \
-  -v "$PWD/aim-data:/aimdata" \
-  tumor-growth-aim up --host 192.168.1.26 --port 43800 --repo /aimdata
-```
+## MLflow import
 
-The deployment's incremental importer copies MLflow run names, experiment metadata, parameters, tags, status, and full metric histories into Aim's own repository. It explicitly finalizes each Aim run and skips MLflow run IDs that are already present. Artifacts remain in MLflow and are not duplicated by this metadata/metric import. This keeps the import bounded and preserves MLflow as the artifact source of truth.
+`aim/import_mlflow.py` copies MLflow run names, readable experiment names, status, parameters, user tags, and full metric histories into Aim. It explicitly closes each Aim run and skips MLflow run IDs already present, so repeated runs are incremental.
+
+The import is one-way and does not modify or delete MLflow runs. MLflow remains the source of truth for artifacts; this importer does not duplicate or relocate them. Aim and MLflow run inventories are compared before the application is deployed.
 
 ## Research reporting rules
 
-- GRU is the current deep recurrent neural architecture.
-- Gompertz, persistence, and exponential extrapolation are classical sanity-check baselines.
-- Do not infer neural-architecture superiority until GRU, LSTM, and vanilla RNN have been evaluated on identical held-out experiment groups, input windows, forecast horizons, preprocessing, and comparable tuning budgets.
-- Historical aggregate values from the combined dataset are not fresh results on the public breast-only data.
+- Keep historical combined-dataset scores labelled as historical; they are not fresh results on the public breast-only data.
+- The PDXE-derived row-level data are not redistributed pending clarification of reuse rights.
+- The project uses preclinical xenograft measurements. Results do not establish clinical prediction accuracy or utility in humans.
