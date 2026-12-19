@@ -1,0 +1,34 @@
+name: Validate research bundle
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compile all Python sources
+        run: python -m py_compile src/*.py
+
+      - name: Verify included CC BY dataset against Zenodo checksum
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          actual="$(md5sum data/ebos_data_breast.xlsx | awk '{print $1}')"
+          expected="5a7d5ada056ec2f4163cdcf2b2f0597f"
+          echo "dataset_md5=$actual"
+          [[ "$actual" == "$expected" ]]
